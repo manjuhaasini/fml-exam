@@ -1,0 +1,1734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FML-1 | Complete Exam Prep | 60M Theory + 40M Numericals</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,600;1,400&display=swap');
+:root{
+  --bg:#07070e;--bg2:#0d0d1a;--bg3:#121224;--card:#111122;--card2:#181830;
+  --border:#252545;--accent:#00e5c0;--accent2:#ff5e5e;--accent3:#ffc947;
+  --accent4:#a78bfa;--text:#dde0f0;--muted:#7878a0;
+  --high:#ff5e5e;--med:#ffc947;--low:#60c8ff;--sw:270px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans',sans-serif;background:var(--bg);color:var(--text);display:flex;min-height:100vh;font-size:15px;line-height:1.75}
+
+/* SIDEBAR */
+#sb{width:var(--sw);min-width:var(--sw);background:var(--bg2);border-right:1px solid var(--border);position:fixed;top:0;left:0;bottom:0;overflow-y:auto;z-index:100;padding-bottom:40px;transition:transform .3s}
+.sb-head{padding:18px 16px 14px;border-bottom:1px solid var(--border);background:var(--bg3);position:sticky;top:0;z-index:2}
+.sb-head h2{font-family:'Syne',sans-serif;font-size:12px;font-weight:800;color:var(--accent);letter-spacing:2px;text-transform:uppercase}
+.cdwn{font-family:'Space Mono',monospace;font-size:24px;color:var(--accent2);margin-top:6px;font-weight:700}
+.cdwn-lbl{font-size:10px;color:var(--muted);letter-spacing:1px;text-transform:uppercase}
+.nt{font-family:'Space Mono',monospace;font-size:9px;color:var(--muted);letter-spacing:2px;text-transform:uppercase;padding:14px 16px 5px}
+.ni{display:block;padding:8px 16px;color:var(--muted);text-decoration:none;font-size:13px;border-left:3px solid transparent;transition:all .2s;cursor:pointer}
+.ni:hover,.ni.active{color:var(--text);border-left-color:var(--accent);background:rgba(0,229,192,.05)}
+.ni .bd{display:inline-block;font-size:9px;padding:2px 5px;border-radius:8px;margin-left:5px;font-family:'Space Mono',monospace;font-weight:700;vertical-align:middle}
+.bh{background:rgba(255,94,94,.2);color:var(--high)}
+.bm{background:rgba(255,201,71,.2);color:var(--med)}
+
+/* MAIN */
+#mn{margin-left:var(--sw);flex:1;min-width:0}
+
+/* HERO */
+.hero{background:linear-gradient(135deg,#07071a 0%,#150725 50%,#071515 100%);padding:55px 50px 45px;border-bottom:1px solid var(--border);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-40%;left:-5%;width:500px;height:500px;background:radial-gradient(circle,rgba(0,229,192,.07) 0%,transparent 60%);pointer-events:none}
+.htag{font-family:'Space Mono',monospace;font-size:11px;color:var(--accent);letter-spacing:3px;text-transform:uppercase;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.htag::before{content:'';display:inline-block;width:28px;height:2px;background:var(--accent)}
+.hero h1{font-family:'Syne',sans-serif;font-size:clamp(26px,4.5vw,50px);font-weight:800;line-height:1.1;margin-bottom:14px;background:linear-gradient(135deg,#fff 0%,var(--accent) 55%,var(--accent4) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p{color:var(--muted);font-size:15px;max-width:560px;margin-bottom:24px}
+.hstats{display:flex;gap:16px;flex-wrap:wrap}
+.hstat{background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:8px;padding:12px 18px;text-align:center}
+.hstat .n{font-family:'Space Mono',monospace;font-size:22px;font-weight:700;color:var(--accent3)}
+.hstat .l{font-size:10px;color:var(--muted);letter-spacing:1px;text-transform:uppercase;margin-top:2px}
+.wbox{background:rgba(255,94,94,.1);border:2px solid rgba(255,94,94,.4);border-radius:10px;padding:16px 22px;margin-top:20px;display:flex;gap:14px;align-items:flex-start}
+.wbox .ic{font-size:24px;flex-shrink:0}
+.wbox strong{color:var(--high);font-size:15px}
+.wbox p{color:var(--text);font-size:14px;margin-top:4px;margin-bottom:0}
+
+/* SECTIONS */
+.sec{padding:46px 50px 28px;border-bottom:1px solid var(--border)}
+.sh{display:flex;align-items:center;gap:12px;margin-bottom:28px}
+.sn{font-family:'Space Mono',monospace;font-size:11px;background:var(--accent);color:var(--bg);padding:4px 10px;border-radius:4px;font-weight:700;letter-spacing:1px;flex-shrink:0}
+.sec h2{font-family:'Syne',sans-serif;font-size:25px;font-weight:800}
+.sec h3{font-family:'Syne',sans-serif;font-size:18px;font-weight:700;color:var(--accent);margin:30px 0 12px;display:flex;align-items:center;gap:10px}
+.sec h3::before{content:'';display:inline-block;width:4px;height:18px;background:var(--accent);border-radius:2px;flex-shrink:0}
+.sec h4{font-size:14px;font-weight:600;color:var(--accent3);margin:18px 0 8px;font-family:'Syne',sans-serif}
+p{margin-bottom:10px}
+ul,ol{padding-left:22px;margin-bottom:12px}
+li{margin-bottom:5px}
+
+/* CARDS */
+.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:18px 22px;margin-bottom:14px}
+.ca{border-left:4px solid var(--accent)}
+.cd{border-left:4px solid var(--high);background:rgba(255,94,94,.04)}
+.cw{border-left:4px solid var(--med);background:rgba(255,201,71,.04)}
+.ci{border-left:4px solid var(--low);background:rgba(96,200,255,.04)}
+.cp{border-left:4px solid var(--accent4);background:rgba(167,139,250,.05)}
+.cg{border-left:4px solid #4ade80;background:rgba(74,222,128,.04)}
+
+/* FORMULA */
+.fm{background:#090912;border:1px solid var(--accent);border-radius:8px;padding:13px 18px;margin:12px 0;font-family:'Space Mono',monospace;font-size:13px;color:var(--accent);position:relative;line-height:1.6}
+.fm::before{content:'FORMULA';position:absolute;top:-9px;left:12px;background:var(--bg);padding:0 8px;font-size:9px;color:var(--muted);letter-spacing:2px;border:1px solid var(--accent);border-radius:3px}
+.fv{color:var(--accent3)}
+
+/* TABLES */
+.tw{overflow-x:auto;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{background:var(--bg3);color:var(--accent);font-family:'Space Mono',monospace;font-size:10px;letter-spacing:1px;text-transform:uppercase;padding:10px 13px;text-align:left;border-bottom:2px solid var(--accent)}
+td{padding:9px 13px;border-bottom:1px solid var(--border);vertical-align:top}
+tr:hover td{background:rgba(255,255,255,.02)}
+
+/* TAGS */
+.tag{display:inline-block;font-size:10px;padding:2px 8px;border-radius:20px;font-family:'Space Mono',monospace;font-weight:700;letter-spacing:.5px;margin:2px}
+.th{background:rgba(255,94,94,.2);color:var(--high);border:1px solid rgba(255,94,94,.4)}
+.tm{background:rgba(255,201,71,.2);color:var(--med);border:1px solid rgba(255,201,71,.4)}
+.tl{background:rgba(96,200,255,.2);color:var(--low);border:1px solid rgba(96,200,255,.4)}
+.mi{display:inline-flex;align-items:center;gap:5px;background:linear-gradient(135deg,rgba(255,94,94,.2),rgba(255,201,71,.2));border:1px solid rgba(255,94,94,.5);color:var(--high);font-family:'Space Mono',monospace;font-size:10px;padding:2px 9px;border-radius:20px;font-weight:700;letter-spacing:1px;margin-left:8px;vertical-align:middle}
+.mi::before{content:'★'}
+
+/* MODEL ANSWER BOXES */
+.qa{background:var(--card);border:1px solid var(--border);border-radius:10px;margin-bottom:22px;overflow:hidden}
+.qa-h{background:var(--bg3);padding:12px 20px;display:flex;align-items:flex-start;justify-content:space-between;border-bottom:1px solid var(--border);gap:12px}
+.qa-num{font-family:'Space Mono',monospace;font-size:11px;color:var(--muted);flex-shrink:0;margin-top:2px}
+.qa-q{font-weight:600;color:var(--text);font-size:14px;line-height:1.5;flex:1}
+.qa-m{font-family:'Space Mono',monospace;font-size:13px;color:var(--accent3);font-weight:700;flex-shrink:0;margin-top:2px}
+.qa-b{padding:18px 22px}
+.tgl{background:rgba(0,229,192,.1);border:1px solid var(--accent);color:var(--accent);border-radius:6px;padding:7px 14px;cursor:pointer;font-family:'Space Mono',monospace;font-size:11px;margin-top:6px;display:inline-block;transition:background .2s}
+.tgl:hover{background:rgba(0,229,192,.2)}
+.ans{display:none;background:rgba(0,229,192,.04);border:1px solid rgba(0,229,192,.2);border-radius:8px;padding:18px;margin-top:12px}
+.ans.show{display:block}
+.ans h4{color:var(--accent3);font-family:'Syne',sans-serif;font-size:14px;font-weight:700;margin:16px 0 6px}
+.ans h4:first-child{margin-top:0}
+.ans p{color:var(--text);font-size:14px}
+.ans ul,.ans ol{font-size:14px}
+.ans li{margin-bottom:6px}
+.ans strong{color:var(--accent)}
+
+/* COLLAPSIBLE */
+.ch{background:var(--card2);border:1px solid var(--border);border-radius:8px;padding:13px 18px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;transition:background .2s;user-select:none}
+.ch:hover{background:var(--bg3)}
+.ch h4{margin:0;font-size:14px;font-family:'Syne',sans-serif;font-weight:700;color:var(--text);display:flex;align-items:center;gap:8px}
+.ci2{font-size:16px;color:var(--accent);transition:transform .3s;flex-shrink:0}
+.ci2.open{transform:rotate(180deg)}
+.cb{display:none;background:var(--card);border:1px solid var(--border);border-top:none;border-radius:0 0 8px 8px;padding:18px 22px;margin-bottom:12px}
+.cb.open{display:block}
+
+/* GRID */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+@media(max-width:900px){.g2{grid-template-columns:1fr}.g3{grid-template-columns:1fr 1fr}}
+
+/* STEPS */
+.steps{counter-reset:step}
+.step{display:flex;gap:14px;margin-bottom:14px}
+.snum{width:30px;height:30px;min-width:30px;background:var(--accent);color:var(--bg);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Space Mono',monospace;font-size:12px;font-weight:700;margin-top:2px}
+.sbody{flex:1}
+.stitle{font-weight:600;color:var(--text);margin-bottom:3px;font-size:14px}
+.sdesc{color:var(--muted);font-size:13px}
+
+/* TIPS */
+.tip{background:rgba(0,229,192,.06);border:1px solid rgba(0,229,192,.25);border-radius:8px;padding:13px 17px;margin:12px 0;display:flex;gap:10px}
+.tip .ic{font-size:18px;flex-shrink:0;margin-top:1px}
+.tip .tc{flex:1;font-size:14px}
+.tip strong{color:var(--accent)}
+.alert{background:rgba(255,94,94,.08);border:1px solid rgba(255,94,94,.3);border-radius:8px;padding:13px 17px;margin:12px 0;display:flex;gap:10px}
+.alert .ic{font-size:18px;flex-shrink:0}
+.alert .tc{flex:1;font-size:14px}
+.alert strong{color:var(--high)}
+
+/* MISC */
+code{font-family:'Space Mono',monospace;font-size:12px;background:rgba(0,229,192,.1);padding:2px 5px;border-radius:3px;color:var(--accent)}
+::-webkit-scrollbar{width:5px;height:5px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--border);border-radius:3px}
+.btt{position:fixed;bottom:22px;right:22px;background:var(--accent);color:var(--bg);border:none;border-radius:50%;width:42px;height:42px;font-size:20px;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 20px rgba(0,229,192,.3);transition:transform .2s;z-index:50}
+.btt:hover{transform:scale(1.1)}
+#menu-toggle{display:none;position:fixed;top:12px;left:12px;z-index:200;background:var(--accent);color:var(--bg);border:none;border-radius:6px;padding:7px 11px;font-size:18px;cursor:pointer;font-weight:700;line-height:1}
+@media(max-width:768px){#sb{transform:translateX(-100%)}#sb.open{transform:translateX(0)}#mn{margin-left:0}#menu-toggle{display:block}.sec{padding:40px 18px 20px}.hero{padding:50px 18px 32px}.g3{grid-template-columns:1fr}}
+hr{border:none;border-top:1px solid var(--border);margin:20px 0}
+.cm-grid{display:grid;grid-template-columns:90px 1fr 1fr;gap:2px;font-size:13px;max-width:440px}
+.mc{padding:11px;border-radius:4px;text-align:center;font-family:'Space Mono',monospace;font-size:12px}
+.mch{background:var(--bg3);color:var(--muted);font-size:11px}
+.mtp{background:rgba(0,229,192,.15);color:var(--accent);font-weight:700}
+.mtn{background:rgba(0,229,192,.15);color:var(--accent);font-weight:700}
+.mfp{background:rgba(255,94,94,.15);color:var(--high);font-weight:700}
+.mfn{background:rgba(255,94,94,.15);color:var(--high);font-weight:700}
+.plist{list-style:none;padding:0}
+.plist li{display:flex;align-items:flex-start;gap:10px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+.plist li:last-child{border-bottom:none}
+.pn{width:22px;height:22px;min-width:22px;background:var(--accent3);color:var(--bg);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Space Mono',monospace;font-size:11px;font-weight:700;margin-top:1px}
+.hl-g{color:var(--accent);font-weight:600}
+.hl-r{color:var(--high);font-weight:600}
+.hl-y{color:var(--accent3);font-weight:600}
+</style>
+</head>
+<body>
+<button id="menu-toggle" onclick="document.getElementById('sb').classList.toggle('open')">☰</button>
+
+<!-- SIDEBAR -->
+<nav id="sb">
+  <div class="sb-head">
+    <h2>FML-1 COMPLETE GUIDE</h2>
+    <div class="cdwn" id="cdwn">24:00:00</div>
+    <div class="cdwn-lbl">⏰ Exam Countdown</div>
+  </div>
+  <div class="nt">Quick Jump</div>
+  <a class="ni" href="#strat">§0 Strategy <span class="bd bh">FIRST</span></a>
+  <a class="ni" href="#stats">§1 Basic Stats + EDA</a>
+  <a class="ni" href="#preprocessing">§2 Data Preprocessing</a>
+  <a class="ni" href="#splitting">§3 Train-Test Split</a>
+  <a class="ni" href="#evaluation">§4 Evaluation Metrics <span class="bd bh">60%</span></a>
+  <a class="ni" href="#regression">§5 Linear Regression</a>
+  <a class="ni" href="#clustering">§6 Clustering</a>
+  <a class="ni" href="#arm">§7 Market Basket Analysis</a>
+  <a class="ni" href="#applications">§8 ML Applications</a>
+  <div class="nt">Theory Answers</div>
+  <a class="ni" href="#q1">Q1: Define ML + Business</a>
+  <a class="ni" href="#q2">Q2: ML Types</a>
+  <a class="ni" href="#q3">Q3: EDA</a>
+  <a class="ni" href="#q4">Q4: Missing Values</a>
+  <a class="ni" href="#q5">Q5: Outliers</a>
+  <a class="ni" href="#q6">Q6: Encoding</a>
+  <a class="ni" href="#q7">Q7: K-Fold CV</a>
+  <a class="ni" href="#q8">Q8: Evaluation Metrics</a>
+  <a class="ni" href="#q9">Q9: Association Rules + MBA</a>
+  <a class="ni" href="#q10">Q10: Ethics in ML</a>
+  <div class="nt">Numericals</div>
+  <a class="ni" href="#n-stats">Stats Numericals</a>
+  <a class="ni" href="#n-metrics">Metrics Numericals</a>
+  <a class="ni" href="#n-regression">Regression Numericals</a>
+  <a class="ni" href="#n-kmeans">K-Means Numerical</a>
+  <a class="ni" href="#n-apriori">Apriori Numerical</a>
+  <div class="nt">Last Min</div>
+  <a class="ni" href="#formulas">Formula Sheet</a>
+  <a class="ni" href="#lastmin">Last Minute</a>
+</nav>
+
+<!-- MAIN -->
+<main id="mn">
+
+<!-- HERO -->
+<div class="hero">
+  <div class="htag">Fundamentals of Machine Learning - 1 | Complete Exam Prep v2</div>
+  <h1>Full Syllabus<br>Crash Course</h1>
+  <p>Updated with ALL missed content. Model answers for every theory question. Full numericals with steps. Built from your slides.</p>
+  <div class="hstats">
+    <div class="hstat"><div class="n">60M</div><div class="l">Theory</div></div>
+    <div class="hstat"><div class="n">40M</div><div class="l">Numericals</div></div>
+    <div class="hstat"><div class="n">10</div><div class="l">Theory Q&As</div></div>
+    <div class="hstat"><div class="n">5</div><div class="l">Full Numericals</div></div>
+  </div>
+  <div class="wbox">
+    <span class="ic">⚠️</span>
+    <div>
+      <strong>CORRECTED WEIGHTAGE: 60% Theory | 40% Numericals</strong>
+      <p>Theory answers are your priority. But numericals are still 40 marks — don't skip them. Master the confusion matrix + Apriori + K-Means to cover the bulk.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════ SECTION 0: STRATEGY ═══════════════════════════ -->
+<section class="sec" id="strat">
+  <div class="sh"><span class="sn">§0</span><h2>Exam Strategy</h2></div>
+  <div class="card ca">
+    <h4 style="color:var(--accent);margin-bottom:12px;">📋 DO THIS FIRST — Priority Order</h4>
+    <ul class="plist">
+      <li><span class="pn">1</span><div><strong>Read all 10 theory model answers</strong> (§Theory section). These cover 60 marks. Write them like toppers. <span class="tag th">HIGHEST PRIORITY</span></div></li>
+      <li><span class="pn">2</span><div><strong>Memorize all metric formulas</strong> — Accuracy, Precision, Recall, F1, MAE, MSE, RMSE, R² <span class="tag th">CRITICAL</span></div></li>
+      <li><span class="pn">3</span><div><strong>Practice Apriori numerical</strong> — Support/Confidence/Lift calculation <span class="tag th">CRITICAL</span></div></li>
+      <li><span class="pn">4</span><div><strong>Practice K-Means iteration</strong> — Euclidean distance table + centroid update <span class="tag tm">HIGH</span></div></li>
+      <li><span class="pn">5</span><div><strong>Stats numerical</strong> — Mean, Median, Mode, IQR, SD, Variance <span class="tag tm">HIGH</span></div></li>
+      <li><span class="pn">6</span><div><strong>Linear Regression numerical</strong> — b0, b1, Y-hat, R² <span class="tag tm">MEDIUM</span></div></li>
+    </ul>
+  </div>
+
+  <h3>24-Hour Time Plan</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Hours</th><th>Topic</th><th>What to Do</th></tr></thead>
+    <tbody>
+      <tr><td>1–3</td><td>Theory Q1–Q5 (ML Basics, EDA, Preprocessing)</td><td>Read + memorize structure of each answer</td></tr>
+      <tr><td>3–5</td><td>Theory Q6–Q10 (CV, Metrics, ARM, Ethics)</td><td>Read + memorize key points</td></tr>
+      <tr><td>5–7</td><td>Stats + Evaluation Metrics Numericals</td><td>Practice 3 confusion matrix problems cold</td></tr>
+      <tr><td>7–9</td><td>Apriori + K-Means Numericals</td><td>Reproduce full worked examples from memory</td></tr>
+      <tr><td>9–11</td><td>Regression Numerical</td><td>Practice b0, b1 calculation + MAE/MSE/RMSE</td></tr>
+      <tr><td>11–12</td><td>Formula sheet review + Last-minute notes</td><td>Write every formula 2x from memory</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="g2" style="margin-top:16px;">
+    <div class="card cd"><strong>🚫 Skip / Skim:</strong><ul style="margin-top:8px"><li>Python file modes (IDLE, open())</li><li>FP-Growth details</li><li>t-SNE, UMAP</li><li>Factor analysis steps 4-7</li><li>Time-series CV</li></ul></div>
+    <div class="card ca"><strong>✅ Never Skip:</strong><ul style="margin-top:8px"><li>All metric formulas</li><li>Confusion matrix numericals</li><li>Apriori example</li><li>K-Means 5 steps</li><li>EDA types + steps</li><li>All 10 theory Q&As</li></ul></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ SECTION 1: STATS + EDA ═══════════════════════════ -->
+<section class="sec" id="stats">
+  <div class="sh"><span class="sn">§1</span><h2>Basic Statistics & EDA</h2></div>
+
+  <h3>Descriptive Statistics — All Formulas</h3>
+  <div class="g2">
+    <div>
+      <h4>Measures of Central Tendency</h4>
+      <div class="fm">Mean (μ) = Σx / n<br><span class="fv">Sum of all values ÷ count</span></div>
+      <div class="fm">Median = Middle value when sorted<br><span class="fv">Even n: average of middle two<br>Odd n: middle value directly</span></div>
+      <div class="fm">Mode = Most frequently occurring value<br><span class="fv">Can have no mode, one mode, or multiple</span></div>
+    </div>
+    <div>
+      <h4>Measures of Dispersion / Spread</h4>
+      <div class="fm">Range = Max − Min</div>
+      <div class="fm">Variance (σ²) = Σ(x − μ)² / n</div>
+      <div class="fm">Standard Deviation (σ) = √Variance</div>
+      <div class="fm">IQR = Q3 − Q1<br><span class="fv">Q1 = 25th percentile | Q3 = 75th percentile</span></div>
+    </div>
+  </div>
+
+  <div class="card cw" style="margin-top:6px;">
+    <strong>🧮 Worked Stats Example from Slides:</strong><br>
+    Data: 15, 3, 12, 0, 24, 3 → Sorted: <strong>0, 3, 3, 12, 15, 24</strong><br>
+    Mean = (0+3+3+12+15+24)/6 = 57/6 = <strong>9.5</strong> | Median = (3+12)/2 = <strong>7.5</strong> | Mode = <strong>3</strong><br>
+    Range = 24−0 = <strong>24</strong> | SD = <strong>8.38</strong> | Variance = <strong>70.22</strong><br>
+    Q1 = 3, Q3 = 15 → IQR = 15−3 = <strong>12</strong>
+  </div>
+
+  <h3 id="eda-section">Exploratory Data Analysis (EDA)</h3>
+  <p><strong>Definition:</strong> EDA is the process of analyzing and visualizing datasets to summarize main characteristics, identify patterns, detect anomalies, and test hypotheses — before applying any ML model.</p>
+
+  <h4>Types of EDA</h4>
+  <div class="tw"><table>
+    <thead><tr><th>Type</th><th>Focus</th><th>Tools/Techniques</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Univariate Analysis</strong></td><td>One variable at a time</td><td>Histograms, Box plots, Bar charts, Mean/Median/Mode</td></tr>
+      <tr><td><strong>Bivariate Analysis</strong></td><td>Relationship between 2 variables</td><td>Scatter plots, Correlation coefficient, Line graphs, Cross-tabs</td></tr>
+      <tr><td><strong>Multivariate Analysis</strong></td><td>3+ variables simultaneously</td><td>Pair plots, Heatmaps, PCA, Correlation matrix</td></tr>
+    </tbody>
+  </table></div>
+
+  <h4>Data Visualization Tools</h4>
+  <div class="tw"><table>
+    <thead><tr><th>Chart</th><th>Best For</th><th>Example</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Histogram</strong></td><td>Frequency distribution of numeric data</td><td>Distribution of salary bands</td></tr>
+      <tr><td><strong>Box Plot</strong></td><td>Median, quartiles, outliers</td><td>Salary spread across departments</td></tr>
+      <tr><td><strong>Bar Chart</strong></td><td>Counts for categorical variables</td><td>Number of customers per region</td></tr>
+      <tr><td><strong>Pie Chart</strong></td><td>Proportions of a whole</td><td>Market share by brand</td></tr>
+      <tr><td><strong>Scatter Plot</strong></td><td>Relationship between 2 numeric variables</td><td>Height vs. Weight, Spend vs. Revenue</td></tr>
+      <tr><td><strong>Heatmap</strong></td><td>Correlation matrix visualization</td><td>Which features correlate with each other</td></tr>
+      <tr><td><strong>Line Graph</strong></td><td>Trends over time</td><td>Monthly sales growth</td></tr>
+    </tbody>
+  </table></div>
+
+  <h4>EDA Steps (12 Steps — know at least 8)</h4>
+  <div class="card">
+    <ol>
+      <li><strong>Understand the Data</strong> — Know the domain, objectives</li>
+      <li><strong>Data Collection</strong> — From databases, APIs, files</li>
+      <li><strong>Data Cleaning</strong> — Handle missing, duplicates, data types, errors</li>
+      <li><strong>Data Transformation</strong> — Normalize, scale, engineer features</li>
+      <li><strong>Data Integration</strong> — Combine from multiple sources</li>
+      <li><strong>Univariate Analysis</strong> — Summary stats per variable</li>
+      <li><strong>Bivariate Analysis</strong> — Scatter plots, correlations</li>
+      <li><strong>Multivariate Analysis</strong> — Pair plots, PCA</li>
+      <li><strong>Data Visualization</strong> — Charts, graphs, heatmaps</li>
+      <li><strong>Identify Patterns and Outliers</strong></li>
+      <li><strong>Hypothesis Testing</strong> — t-tests, chi-square</li>
+      <li><strong>Document and Report Findings</strong></li>
+    </ol>
+  </div>
+  <div class="tip"><span class="ic">💡</span><div class="tc"><strong>Python Libraries for EDA:</strong> Pandas (data manipulation), Matplotlib (basic plots), Seaborn (statistical visualization), NumPy (numerical operations). The 4 you must mention in theory answers.</div></div>
+</section>
+
+<!-- ═══════════════════════════ SECTION 2: DATA PREPROCESSING ═══════════════════════════ -->
+<section class="sec" id="preprocessing">
+  <div class="sh"><span class="sn">§2</span><h2>Data Preprocessing</h2></div>
+
+  <h3>1. Handling Missing Values</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Method</th><th>When to Use</th><th>Python Code</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Mean Imputation</strong></td><td>Continuous data, no skew</td><td><code>df['col'].fillna(df['col'].mean())</code></td></tr>
+      <tr><td><strong>Median Imputation</strong></td><td>Skewed data / outliers present</td><td><code>df['col'].fillna(df['col'].median())</code></td></tr>
+      <tr><td><strong>Mode Imputation</strong></td><td>Categorical data</td><td><code>df['col'].fillna(df['col'].mode()[0])</code></td></tr>
+      <tr><td><strong>Constant / 0</strong></td><td>When 0 is meaningful</td><td><code>df['col'].fillna(0)</code></td></tr>
+      <tr><td><strong>Row Deletion</strong></td><td>Very few rows missing (&lt;5%)</td><td><code>df.dropna()</code></td></tr>
+      <tr><td><strong>Column Deletion</strong></td><td>&gt;70% values missing in a column</td><td><code>df.drop('col', axis=1)</code></td></tr>
+    </tbody>
+  </table></div>
+  <p>Detect missing: <code>df.isnull().sum()</code></p>
+
+  <h3>2. Outlier Detection and Treatment</h3>
+  <div class="g2">
+    <div>
+      <div class="fm">Z-Score = (X − μ) / σ<br><span class="fv">|Z| &gt; 3 → Outlier</span></div>
+    </div>
+    <div>
+      <div class="fm">IQR = Q3 − Q1<br>Lower = Q1 − 1.5 × IQR<br>Upper = Q3 + 1.5 × IQR<br><span class="fv">Outside bounds → Outlier</span></div>
+    </div>
+  </div>
+  <p><strong>Treatment options:</strong> Remove the outlier | Replace with median | Cap at boundary (Winsorization)</p>
+  <p><strong>Why outliers are dangerous:</strong> They skew the regression line, distort the mean, and reduce model accuracy.</p>
+
+  <h3>3. Removing Duplicates</h3>
+  <p>Duplicate rows = identical records that occur more than once, inflating counts and biasing models.</p>
+  <p><code>df.duplicated().sum()</code> → detect | <code>df.drop_duplicates()</code> → remove</p>
+
+  <h3>4. Encoding Categorical Variables</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Encoding Type</th><th>When to Use</th><th>Example</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Label Encoding</strong></td><td>Ordinal categories (order matters)</td><td>Low=0, Medium=1, High=2</td></tr>
+      <tr><td><strong>One-Hot Encoding</strong></td><td>Nominal categories (no order)</td><td>Red=[1,0,0], Blue=[0,1,0], Green=[0,0,1]</td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>Why encoding?</strong> ML algorithms work with numbers, not text. Encoding converts categorical text into numeric form.</p>
+  <div class="alert"><span class="ic">⚠️</span><div class="tc"><strong>One-Hot Encoding pitfall:</strong> Dummy Variable Trap — if you have 3 categories, use only 2 dummy columns (drop one). Otherwise you create perfect multicollinearity.</div></div>
+
+  <h3>5. Data Transformation / Scaling</h3>
+  <div class="g2">
+    <div class="card"><strong>Min-Max Normalization</strong><div class="fm" style="margin-top:8px;">X_norm = (X − X_min) / (X_max − X_min)<br><span class="fv">Scale to [0, 1]</span></div><p style="font-size:13px">Use when features need to be bounded between 0 and 1.</p></div>
+    <div class="card"><strong>Standardization (Z-Score Scaling)</strong><div class="fm" style="margin-top:8px;">X_std = (X − μ) / σ<br><span class="fv">Mean=0, SD=1</span></div><p style="font-size:13px">Use when data is normally distributed or for distance-based algorithms.</p></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ SECTION 3: TRAIN-TEST SPLIT ═══════════════════════════ -->
+<section class="sec" id="splitting">
+  <div class="sh"><span class="sn">§3</span><h2>Train-Test Split & Cross Validation</h2></div>
+
+  <div class="tw"><table>
+    <thead><tr><th>Split</th><th>Typical %</th><th>Purpose</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Training Set</strong></td><td>70%</td><td>Model learns patterns from this data</td></tr>
+      <tr><td><strong>Validation Set</strong></td><td>15%</td><td>Tune hyperparameters, prevent overfitting</td></tr>
+      <tr><td><strong>Test Set</strong></td><td>15%</td><td>Final unbiased evaluation of the model</td></tr>
+    </tbody>
+  </table></div>
+
+  <h4>Overfitting vs Underfitting</h4>
+  <div class="g2">
+    <div class="card cd"><strong>Overfitting</strong><p style="font-size:13px;margin-top:6px">Model memorizes training data. Performs excellently on training, poorly on new data. Too complex.</p></div>
+    <div class="card cw"><strong>Underfitting</strong><p style="font-size:13px;margin-top:6px">Model is too simple. Fails to capture the pattern even in training data.</p></div>
+  </div>
+
+  <h4>K-Fold Cross Validation</h4>
+  <div class="steps">
+    <div class="step"><div class="snum">1</div><div class="sbody"><div class="stitle">Divide dataset into K equal folds</div></div></div>
+    <div class="step"><div class="snum">2</div><div class="sbody"><div class="stitle">In fold i: use fold i as test, rest (K-1 folds) as training</div></div></div>
+    <div class="step"><div class="snum">3</div><div class="sbody"><div class="stitle">Repeat K times, each fold becomes test once</div></div></div>
+    <div class="step"><div class="snum">4</div><div class="sbody"><div class="stitle">Final score = average of K scores</div></div></div>
+  </div>
+  <div class="fm">Final CV Score = (Score₁ + Score₂ + ... + Scoreₖ) / K</div>
+
+  <div class="tw"><table>
+    <thead><tr><th>Method</th><th>K Value</th><th>Best For</th></tr></thead>
+    <tbody>
+      <tr><td>Standard K-Fold</td><td>5 or 10</td><td>Balanced datasets, general use</td></tr>
+      <tr><td>Stratified K-Fold</td><td>Any K</td><td>Imbalanced class distribution</td></tr>
+      <tr><td>LOOCV</td><td>K = n</td><td>Very small datasets</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- ═══════════════════════════ SECTION 4: EVALUATION METRICS ═══════════════════════════ -->
+<section class="sec" id="evaluation">
+  <div class="sh"><span class="sn">§4</span><h2>Evaluation Metrics <span class="mi">MOST IMPORTANT</span></h2></div>
+
+  <h3>The Confusion Matrix</h3>
+  <div style="background:#090912;border:1px solid var(--border);border-radius:10px;padding:18px;margin:14px 0;overflow-x:auto;">
+    <div class="cm-grid">
+      <div class="mc mch"></div><div class="mc mch">Predicted: YES</div><div class="mc mch">Predicted: NO</div>
+      <div class="mc mch">Actual: YES</div><div class="mc mtp">TP<br><small>True Positive</small><br><small style="color:var(--muted)">Correct YES</small></div><div class="mc mfn">FN<br><small>False Negative</small><br><small style="color:var(--muted)">Type II Error</small></div>
+      <div class="mc mch">Actual: NO</div><div class="mc mfp">FP<br><small>False Positive</small><br><small style="color:var(--muted)">Type I Error</small></div><div class="mc mtn">TN<br><small>True Negative</small><br><small style="color:var(--muted)">Correct NO</small></div>
+    </div>
+  </div>
+  <div class="tip"><span class="ic">🧠</span><div class="tc"><strong>Memory Trick:</strong> FP = "Cried Wolf" (said YES, was NO). FN = "Missed Criminal" (said NO, was YES). FN is more dangerous in medical/safety contexts.</div></div>
+
+  <h3>Classification Metrics — All Formulas</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Metric</th><th>Formula</th><th>Use When</th><th>Business Example</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Accuracy</strong></td><td><code>(TP+TN)/(TP+TN+FP+FN)</code></td><td>Balanced classes</td><td>General classifiers</td></tr>
+      <tr><td><strong>Precision</strong></td><td><code>TP/(TP+FP)</code></td><td>Cost of FP is HIGH</td><td>Credit limit reduction</td></tr>
+      <tr><td><strong>Recall / Sensitivity</strong></td><td><code>TP/(TP+FN)</code></td><td>Cost of FN is HIGH</td><td>Disease/fraud detection</td></tr>
+      <tr><td><strong>F1 Score</strong></td><td><code>2PR/(P+R)</code></td><td>Need balance of P and R</td><td>Spam filtering</td></tr>
+      <tr><td><strong>Specificity</strong></td><td><code>TN/(TN+FP)</code></td><td>True negative rate</td><td>Healthy patients identified</td></tr>
+    </tbody>
+  </table></div>
+
+  <h4>ROC Curve and AUC</h4>
+  <ul>
+    <li><strong>ROC Curve:</strong> Plots TPR (Recall) on Y-axis vs FPR (1−Specificity) on X-axis at all thresholds</li>
+    <li><strong>AUC (Area Under Curve):</strong> Single number summarizing the ROC curve</li>
+    <li>AUC = 1.0 → Perfect classifier | AUC = 0.5 → Random guessing | AUC &lt; 0.5 → Worse than random</li>
+    <li>Higher AUC = better model. E.g., Model A (AUC=0.85) beats Model B (AUC=0.79)</li>
+    <li>Best for binary classification comparison</li>
+  </ul>
+
+  <h3>Regression Metrics — All Formulas</h3>
+  <div class="g2">
+    <div><div class="fm">MAE = (1/n) × Σ|yᵢ − ŷᵢ|<br><span class="fv">Mean Absolute Error — least sensitive to outliers</span></div></div>
+    <div><div class="fm">MSE = (1/n) × Σ(yᵢ − ŷᵢ)²<br><span class="fv">Mean Squared Error — penalizes large errors more</span></div></div>
+    <div><div class="fm">RMSE = √MSE<br><span class="fv">Root MSE — same units as output, most interpretable</span></div></div>
+    <div><div class="fm">R² = 1 − (SS_res / SS_tot)<br><span class="fv">Range 0–1. Closer to 1 = better fit.</span></div></div>
+  </div>
+  <div class="tip"><span class="ic">💡</span><div class="tc"><strong>R² Interpretation:</strong> If R² = 0.60, then 60% of the variation in the dependent variable is explained by the independent variables. The remaining 40% is unexplained.</div></div>
+</section>
+
+<!-- ═══════════════════════════ SECTION 5: LINEAR REGRESSION ═══════════════════════════ -->
+<section class="sec" id="regression">
+  <div class="sh"><span class="sn">§5</span><h2>Linear Regression</h2></div>
+
+  <h4>Regression Equations</h4>
+  <div class="g2">
+    <div class="fm">Simple Linear Regression:<br>y = b₀ + b₁x<br><span class="fv">b₀ = intercept | b₁ = slope/coefficient</span></div>
+    <div class="fm">Multiple Linear Regression:<br>y = b₀ + b₁x₁ + b₂x₂ + ... + bₙxₙ</div>
+  </div>
+
+  <h4>Calculating b₁ and b₀ manually</h4>
+  <div class="fm">b₁ = Σ(X−X̄)(Y−Ȳ) / Σ(X−X̄)²<br><br>b₀ = Ȳ − b₁ × X̄</div>
+
+  <div class="tw"><table>
+    <thead><tr><th>Type</th><th>Equation</th><th>Variables</th></tr></thead>
+    <tbody>
+      <tr><td>Simple LR</td><td>y = b₀ + b₁x</td><td>1 independent variable</td></tr>
+      <tr><td>Multiple LR</td><td>y = b₀ + b₁x₁ + b₂x₂ + ...</td><td>2+ independent variables</td></tr>
+      <tr><td>Polynomial</td><td>y = b₀ + b₁x + b₂x²</td><td>Non-linear relationships</td></tr>
+    </tbody>
+  </table></div>
+
+  <h4>Interpreting b₀ and b₁</h4>
+  <ul>
+    <li><strong>b₁ (slope/coefficient):</strong> For every 1 unit increase in X, Y changes by b₁ units</li>
+    <li><strong>b₀ (intercept):</strong> Value of Y when X = 0 (base level contribution)</li>
+    <li>If b₀ is negative → there is a negative baseline contribution</li>
+  </ul>
+
+  <h4>Business Applications of Linear Regression</h4>
+  <div class="tw"><table>
+    <thead><tr><th>Function</th><th>IV (X)</th><th>DV (Y) Predicted</th></tr></thead>
+    <tbody>
+      <tr><td>Sales</td><td>Marketing spend</td><td>Revenue</td></tr>
+      <tr><td>HR</td><td>Experience (years)</td><td>Salary</td></tr>
+      <tr><td>Finance</td><td>Credit score, income</td><td>Loan default probability</td></tr>
+      <tr><td>Operations</td><td>Distance, fuel price</td><td>Shipping cost</td></tr>
+      <tr><td>Healthcare</td><td>Tobacco use</td><td>Cancer risk</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- ═══════════════════════════ SECTION 6: CLUSTERING ═══════════════════════════ -->
+<section class="sec" id="clustering">
+  <div class="sh"><span class="sn">§6</span><h2>Cluster Analysis</h2></div>
+
+  <div class="tw"><table>
+    <thead><tr><th>Feature</th><th>K-Means</th><th>Hierarchical</th></tr></thead>
+    <tbody>
+      <tr><td>Type</td><td>Non-hierarchical / partitioning</td><td>Tree-based</td></tr>
+      <tr><td>K specified upfront?</td><td>✅ Yes, required</td><td>❌ Not required</td></tr>
+      <tr><td>Output</td><td>K flat clusters</td><td>Dendrogram (tree)</td></tr>
+      <tr><td>Approach</td><td>Iterative centroid update</td><td>Agglomerative (bottom-up) or Divisive (top-down)</td></tr>
+      <tr><td>Flexibility</td><td>Must decide K beforehand</td><td>Cut dendrogram at any level for any K</td></tr>
+    </tbody>
+  </table></div>
+
+  <h4>K-Means Algorithm — 5 Steps</h4>
+  <div class="steps">
+    <div class="step"><div class="snum">1</div><div class="sbody"><div class="stitle">Choose K (number of clusters)</div><div class="sdesc">This is a hyperparameter you decide. K=2 means 2 groups.</div></div></div>
+    <div class="step"><div class="snum">2</div><div class="sbody"><div class="stitle">Select K random centroids</div><div class="sdesc">Initial center points. Examiner usually provides them.</div></div></div>
+    <div class="step"><div class="snum">3</div><div class="sbody"><div class="stitle">Assign each point to nearest centroid</div><div class="sdesc">Use Euclidean distance. Each point joins the cluster with the closest centroid.</div></div></div>
+    <div class="step"><div class="snum">4</div><div class="sbody"><div class="stitle">Recalculate centroid as mean of cluster</div><div class="sdesc">New centroid = (mean of all x-coordinates, mean of all y-coordinates) in that cluster</div></div></div>
+    <div class="step"><div class="snum">5</div><div class="sbody"><div class="stitle">Repeat steps 3–4 until convergence</div><div class="sdesc">Stop when no data point changes its cluster assignment.</div></div></div>
+  </div>
+  <div class="fm">Euclidean Distance = √( (x₁ − x₂)² + (y₁ − y₂)² )</div>
+
+  <h4>Hierarchical Clustering</h4>
+  <ul>
+    <li><strong>Agglomerative (Bottom-Up):</strong> Start with every point as its own cluster. Merge the two closest clusters at each step. Continue until one cluster remains.</li>
+    <li><strong>Divisive (Top-Down):</strong> Start with all points in one cluster. Split the most dissimilar points at each step.</li>
+    <li><strong>Dendrogram:</strong> The tree diagram showing the merging process. Cut at desired height to get desired number of clusters.</li>
+    <li><strong>Linkage Methods:</strong> Single linkage (nearest neighbor), Complete linkage (farthest neighbor), Average linkage</li>
+  </ul>
+
+  <h4>Cluster Analysis Assumptions</h4>
+  <ul>
+    <li>Sample is representative of the population</li>
+    <li>Variables are not significantly correlated</li>
+    <li>Distance metric (usually Euclidean) measures similarity</li>
+    <li>Data is standardized (no outliers)</li>
+  </ul>
+</section>
+
+<!-- ═══════════════════════════ SECTION 7: ARM ═══════════════════════════ -->
+<section class="sec" id="arm">
+  <div class="sh"><span class="sn">§7</span><h2>Market Basket Analysis & Association Rule Mining</h2></div>
+
+  <p><strong>Definition:</strong> Association Rule Mining discovers interesting relationships between items in large transactional datasets. The rule takes the form: If {X} → Then {Y}.</p>
+
+  <h4>Three Key Metrics</h4>
+  <div class="g3">
+    <div class="fm">Support(A→B) = Freq(A ∩ B) / N<br><span class="fv">How often A and B appear TOGETHER in all transactions</span></div>
+    <div class="fm">Confidence(A→B) = Freq(A ∩ B) / Freq(A)<br><span class="fv">Given A was bought, how often B was also bought</span></div>
+    <div class="fm">Lift(A→B) = Confidence(A→B) / Support(B)<br><span class="fv">&gt;1 = Positive | =1 = No assoc | &lt;1 = Negative</span></div>
+  </div>
+
+  <h4>Apriori Algorithm — Key Concept</h4>
+  <p><strong>Antimonotone Property:</strong> If an itemset is infrequent (doesn't meet min support), ALL its supersets are also infrequent. This allows pruning of the search space.</p>
+  <p><strong>Steps:</strong> C1 → Prune → L1 → Generate C2 → Prune → L2 → ... → Generate Rules from frequent itemsets → Check confidence</p>
+
+  <div class="tw"><table>
+    <thead><tr><th>Term</th><th>Definition</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Antecedent</strong></td><td>The IF part of the rule. E.g., {Bread} in {Bread → Butter}</td></tr>
+      <tr><td><strong>Consequent</strong></td><td>The THEN part. E.g., {Butter}</td></tr>
+      <tr><td><strong>Itemset</strong></td><td>A group of items. {Milk, Bread} = 2-itemset</td></tr>
+      <tr><td><strong>Frequent Itemset</strong></td><td>Itemset with count ≥ minimum support threshold</td></tr>
+      <tr><td><strong>Min Support</strong></td><td>Minimum occurrence threshold to be "frequent"</td></tr>
+      <tr><td><strong>Min Confidence</strong></td><td>Minimum confidence threshold to accept a rule</td></tr>
+    </tbody>
+  </table></div>
+
+  <h4>Market Basket Analysis Applications</h4>
+  <div class="g2">
+    <div class="card ca">
+      <strong>Retail (Amazon):</strong> "Customers who bought X also bought Y" recommendations. Store layout — place associated products near each other.
+    </div>
+    <div class="card ci">
+      <strong>Other industries:</strong> Medical: symptom-disease patterns | Banking: product cross-selling | Education: student performance patterns | Technology: autocomplete suggestions (Google)
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ SECTION 8: ML APPLICATIONS ═══════════════════════════ -->
+<section class="sec" id="applications">
+  <div class="sh"><span class="sn">§8</span><h2>ML Applications in Business</h2></div>
+
+  <h3>ML in Marketing</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Use Case</th><th>How ML Helps</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Audience Segmentation</strong></td><td>K-Means clustering groups customers for targeted campaigns</td></tr>
+      <tr><td><strong>Recommendation Engines</strong></td><td>Association rules suggest products likely to be purchased together</td></tr>
+      <tr><td><strong>Predictive Analytics</strong></td><td>Regression forecasts future sales, customer churn</td></tr>
+      <tr><td><strong>Dynamic Pricing</strong></td><td>ML adjusts prices in real-time based on demand and competition</td></tr>
+      <tr><td><strong>Personalization</strong></td><td>Tailor content, emails, and offers to individual preferences</td></tr>
+      <tr><td><strong>Paid Ads Optimization</strong></td><td>ML improves targeting, bidding strategies, and ROI</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>ML in Finance</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Application</th><th>What It Does</th><th>Example</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Fraud Detection</strong></td><td>Anomaly detection on real-time transactions</td><td>PayPal detects unusual patterns and blocks transactions</td></tr>
+      <tr><td><strong>Credit Scoring</strong></td><td>Predicts loan default probability</td><td>Banks use income, history to approve/reject loans</td></tr>
+      <tr><td><strong>Algorithmic Trading</strong></td><td>High-speed ML-driven buy/sell decisions</td><td>Trading platforms execute in milliseconds</td></tr>
+      <tr><td><strong>Robo-Advisors</strong></td><td>Automated portfolio management</td><td>Betterment, Zerodha Coin</td></tr>
+      <tr><td><strong>Sentiment Analysis</strong></td><td>Analyze news/social media to predict market trends</td><td>Stock price prediction from Twitter sentiment</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>ML in Human Resources (HR)</h3>
+  <div class="tw"><table>
+    <thead><tr><th>HR Function</th><th>How ML Is Used</th><th>Company</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Resume Screening</strong></td><td>ML matches skills to job roles, shortlists candidates</td><td>Unilever</td></tr>
+      <tr><td><strong>Attrition Prediction</strong></td><td>Predicts which employees are likely to resign</td><td>Amazon</td></tr>
+      <tr><td><strong>Performance Management</strong></td><td>People analytics to evaluate employee performance</td><td>Google</td></tr>
+      <tr><td><strong>HR Chatbots</strong></td><td>AI answers queries on leave, payroll, policies</td><td>IBM</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- ═══════════════════════════ THEORY MODEL ANSWERS ═══════════════════════════ -->
+<section class="sec" id="q1">
+  <div class="sh"><span class="sn">THEORY</span><h2>Model Answers — Full Exam Format</h2></div>
+  <div class="tip"><span class="ic">📝</span><div class="tc"><strong>Topper Formula for Every Answer:</strong> Introduction (2–3 lines) → Definition → Key Points with headings → Table or Diagram → Business Example → Conclusion. Never skip the example.</div></div>
+
+  <!-- Q1 -->
+  <div class="qa">
+    <div class="qa-h">
+      <span class="qa-num">Q1</span>
+      <div class="qa-q">Define Machine Learning and explain its relevance to business administration with examples.</div>
+      <span class="qa-m">10M</span>
+    </div>
+    <div class="qa-b">
+      <button class="tgl" onclick="toggleAns(this)">▶ Show Model Answer</button>
+      <div class="ans">
+        <h4>Introduction</h4>
+        <p>In today's data-driven world, the ability to extract actionable insights from vast amounts of data is a critical competitive advantage. Machine Learning (ML), a branch of Artificial Intelligence, enables systems to learn from data without being explicitly programmed — making it one of the most powerful tools available to modern businesses.</p>
+
+        <h4>Definition</h4>
+        <p>Machine Learning is a subset of Artificial Intelligence that provides systems the ability to <strong>automatically learn and improve from experience without being explicitly programmed</strong>. It focuses on developing algorithms that can access data and use it to learn for themselves by identifying patterns, making predictions, and improving over time.</p>
+        <p>In business terms: ML is the task of making computers more intelligent without explicitly teaching them how to behave — it does so by identifying patterns in data.</p>
+
+        <h4>Why Is ML Relevant to Business?</h4>
+        <div class="tw"><table>
+          <thead><tr><th>Business Need</th><th>How ML Addresses It</th></tr></thead>
+          <tbody>
+            <tr><td>Cost Reduction</td><td>Automates repetitive tasks, reducing labor costs</td></tr>
+            <tr><td>Customer Experience</td><td>Personalization, recommendations, chatbots</td></tr>
+            <tr><td>Decision Making</td><td>Predictive analytics to forecast demand, risk, revenue</td></tr>
+            <tr><td>Competitive Advantage</td><td>Faster insights from data than competitors</td></tr>
+            <tr><td>Risk Management</td><td>Fraud detection, credit scoring, insurance pricing</td></tr>
+          </tbody>
+        </table></div>
+
+        <h4>Drivers of ML Adoption in Business</h4>
+        <ul>
+          <li>Availability of large amounts of data (Big Data)</li>
+          <li>Affordable and scalable cloud storage</li>
+          <li>Growth of powerful yet inexpensive computing (GPUs)</li>
+          <li>Open-source libraries (TensorFlow, Scikit-Learn)</li>
+        </ul>
+
+        <h4>AI vs. ML vs. Deep Learning</h4>
+        <div class="tw"><table>
+          <thead><tr><th>Term</th><th>Scope</th><th>Description</th></tr></thead>
+          <tbody>
+            <tr><td>AI</td><td>Broadest</td><td>Making machines smart in any way</td></tr>
+            <tr><td>ML</td><td>Subset of AI</td><td>Learning from data using algorithms</td></tr>
+            <tr><td>Deep Learning</td><td>Subset of ML</td><td>Multi-layer neural networks for complex tasks</td></tr>
+          </tbody>
+        </table></div>
+
+        <h4>Business Examples</h4>
+        <ul>
+          <li><strong>Amazon:</strong> Recommendation engine ("Customers also bought...") using association rules</li>
+          <li><strong>Netflix:</strong> Personalizes content based on viewing history using collaborative filtering</li>
+          <li><strong>Banks:</strong> Real-time fraud detection using anomaly detection algorithms</li>
+          <li><strong>HR:</strong> Resume screening tools that shortlist candidates using NLP</li>
+          <li><strong>Retail:</strong> Demand forecasting to manage inventory levels</li>
+        </ul>
+
+        <h4>Conclusion</h4>
+        <p>Machine Learning is no longer a futuristic concept — it is a business necessity. Organizations that effectively leverage ML to analyze data, automate processes, and personalize customer experiences gain significant advantages in efficiency, decision quality, and revenue growth. As data volumes continue to grow, ML's role in business administration will only become more central.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q2 -->
+  <div class="qa" id="q2">
+    <div class="qa-h">
+      <span class="qa-num">Q2</span>
+      <div class="qa-q">Compare and contrast Supervised, Unsupervised, and Reinforcement Learning with real-world business use cases.</div>
+      <span class="qa-m">10M</span>
+    </div>
+    <div class="qa-b">
+      <button class="tgl" onclick="toggleAns(this)">▶ Show Model Answer</button>
+      <div class="ans">
+        <h4>Introduction</h4>
+        <p>Machine Learning is broadly classified into three paradigms based on the nature of the data and the learning process: Supervised Learning, Unsupervised Learning, and Reinforcement Learning. Understanding the distinctions among these is fundamental to selecting the right approach for any business problem.</p>
+
+        <h4>1. Supervised Learning</h4>
+        <p><strong>Definition:</strong> The algorithm is trained on labeled data — each input has a corresponding correct output. The model learns the mapping from inputs to outputs and generalizes to new data.</p>
+        <p><strong>Key Idea:</strong> "A teacher supervises the learning" — corrects the model when it makes errors.</p>
+        <p><strong>Types:</strong> Classification (output is a category: Yes/No) and Regression (output is a number: price, salary)</p>
+        <p><strong>Business Examples:</strong> Loan default prediction, Spam email detection, Customer churn prediction, Price forecasting</p>
+
+        <h4>2. Unsupervised Learning</h4>
+        <p><strong>Definition:</strong> The algorithm works with unlabeled data to discover hidden patterns, groupings, or structures without any predefined output.</p>
+        <p><strong>Key Idea:</strong> "Explore the data alone, no teacher" — the algorithm finds natural structure.</p>
+        <p><strong>Types:</strong> Clustering (K-Means, Hierarchical) and Association Rule Mining (Apriori)</p>
+        <p><strong>Business Examples:</strong> Customer segmentation, Market basket analysis, Anomaly detection, Dimensionality reduction</p>
+
+        <h4>3. Reinforcement Learning</h4>
+        <p><strong>Definition:</strong> An agent learns to take actions in an environment to maximize cumulative reward. Learning happens through trial and error — good actions receive positive rewards, bad ones receive penalties.</p>
+        <p><strong>Key Idea:</strong> "Learn by reward and punishment, like training a pet."</p>
+        <p><strong>Business Examples:</strong> Autonomous vehicles, Game-playing AI (Chess, Go), Robotic automation, Dynamic pricing systems</p>
+
+        <h4>Comparison Table</h4>
+        <div class="tw"><table>
+          <thead><tr><th>Parameter</th><th>Supervised</th><th>Unsupervised</th><th>Reinforcement</th></tr></thead>
+          <tbody>
+            <tr><td>Labels Needed?</td><td>✅ Yes</td><td>❌ No</td><td>Reward signal</td></tr>
+            <tr><td>Goal</td><td>Predict output</td><td>Find patterns</td><td>Maximize reward</td></tr>
+            <tr><td>Feedback</td><td>Direct correction</td><td>None</td><td>Reward/Penalty</td></tr>
+            <tr><td>Output</td><td>Label or number</td><td>Clusters/rules</td><td>Action policy</td></tr>
+            <tr><td>Algorithms</td><td>Linear Regression, Decision Tree</td><td>K-Means, Apriori</td><td>Q-Learning</td></tr>
+            <tr><td>Data Required</td><td>Labeled dataset</td><td>Unlabeled dataset</td><td>Environment</td></tr>
+          </tbody>
+        </table></div>
+
+        <h4>Conclusion</h4>
+        <p>Each learning paradigm serves distinct business needs. Supervised learning is the most widely used for prediction and classification. Unsupervised learning uncovers hidden patterns for segmentation and discovery. Reinforcement learning excels in sequential decision-making scenarios. Choosing the right approach depends on data availability, the problem type, and the business objective.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q3 -->
+  <div class="qa" id="q3">
+    <div class="qa-h">
+      <span class="qa-num">Q3</span>
+      <div class="qa-q">What is Exploratory Data Analysis (EDA)? Explain the key techniques used in EDA with their importance.</div>
+      <span class="qa-m">10M</span>
+    </div>
+    <div class="qa-b">
+      <button class="tgl" onclick="toggleAns(this)">▶ Show Model Answer</button>
+      <div class="ans">
+        <h4>Introduction</h4>
+        <p>Before building any machine learning model, it is essential to understand the data deeply. Exploratory Data Analysis (EDA) is this critical first step — a process of summarizing, visualizing, and investigating data to discover patterns, detect anomalies, and check assumptions. "Garbage In, Garbage Out" — EDA ensures you're working with quality, well-understood data.</p>
+
+        <h4>Definition</h4>
+        <p>EDA is the process of analyzing and visualizing datasets to summarize their main characteristics, often employing data visualization methods. It helps determine how best to manipulate data sources to get the answers needed, making it easier to discover patterns, spot anomalies, test hypotheses, or check assumptions.</p>
+
+        <h4>Types of EDA</h4>
+        <ul>
+          <li><strong>Univariate Analysis:</strong> Analyzes one variable at a time. Tools: Histograms, Box plots, Summary statistics (mean, median, mode)</li>
+          <li><strong>Bivariate Analysis:</strong> Studies relationships between two variables. Tools: Scatter plots, Correlation coefficient, Cross-tabulation</li>
+          <li><strong>Multivariate Analysis:</strong> Investigates interactions among 3+ variables. Tools: Pair plots, Correlation matrix, Heatmaps, PCA</li>
+        </ul>
+
+        <h4>Key EDA Techniques</h4>
+        <div class="tw"><table>
+          <thead><tr><th>Technique</th><th>What It Does</th><th>Importance</th></tr></thead>
+          <tbody>
+            <tr><td>Descriptive Statistics</td><td>Mean, Median, Mode, SD, IQR</td><td>Understand data center and spread</td></tr>
+            <tr><td>Missing Value Analysis</td><td>Count/identify NaN values</td><td>Enables appropriate imputation or deletion</td></tr>
+            <tr><td>Outlier Detection</td><td>Box plots, Z-score, IQR method</td><td>Prevents bias from extreme values</td></tr>
+            <tr><td>Correlation Analysis</td><td>Correlation matrix, Heatmap</td><td>Identifies multicollinearity between features</td></tr>
+            <tr><td>Distribution Analysis</td><td>Histograms, KDE plots</td><td>Decides normalization/transformation needs</td></tr>
+            <tr><td>Categorical Analysis</td><td>Bar charts, Pie charts</td><td>Understand category distributions</td></tr>
+          </tbody>
+        </table></div>
+
+        <h4>Key Visualization Tools</h4>
+        <ul>
+          <li><strong>Histogram:</strong> Distribution of numeric data (salary ranges, age groups)</li>
+          <li><strong>Box Plot:</strong> Shows median, quartiles, outliers in one chart</li>
+          <li><strong>Scatter Plot:</strong> Relationship between two variables (spend vs. revenue)</li>
+          <li><strong>Heatmap:</strong> Correlation strength between multiple variables using color intensity</li>
+          <li><strong>Bar Chart:</strong> Frequency of categories (customers per region)</li>
+        </ul>
+
+        <h4>Python Libraries for EDA</h4>
+        <p>Pandas (data manipulation), Matplotlib (plotting), Seaborn (statistical visualization), NumPy (numerical operations)</p>
+
+        <h4>Why Is EDA Important?</h4>
+        <ul>
+          <li>Identifies data quality issues before model training</li>
+          <li>Reveals patterns and relationships invisible in raw data</li>
+          <li>Guides feature selection and engineering decisions</li>
+          <li>Validates assumptions of ML algorithms</li>
+          <li>Prevents biased or incorrect models due to bad data</li>
+        </ul>
+
+        <h4>Conclusion</h4>
+        <p>EDA is not just a preliminary step — it is a strategic activity that shapes the entire analytical process. By thoroughly understanding data through visualization and statistics before modeling, data scientists avoid costly mistakes, build more accurate models, and derive more meaningful insights for business decision-making.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q4 -->
+  <div class="qa" id="q4">
+    <div class="qa-h">
+      <span class="qa-num">Q4</span>
+      <div class="qa-q">Explain the various techniques used to handle missing values in a dataset. Why is this step critical in preprocessing?</div>
+      <span class="qa-m">10M</span>
+    </div>
+    <div class="qa-b">
+      <button class="tgl" onclick="toggleAns(this)">▶ Show Model Answer</button>
+      <div class="ans">
+        <h4>Introduction</h4>
+        <p>Real-world datasets are rarely perfect. Missing values — entries where no value is recorded — are among the most common data quality issues. Represented as NULL, NaN, or blank cells, they occur due to data entry errors, system failures, non-responses in surveys, or data migration issues. Handling them appropriately is a critical step in data preprocessing.</p>
+
+        <h4>Why Are Missing Values Problematic?</h4>
+        <ul>
+          <li>Most ML algorithms (e.g., Linear Regression, SVM, Neural Networks) <strong>cannot process missing data</strong> and will throw errors</li>
+          <li>Missing data can introduce <strong>bias</strong> into the model if not handled correctly</li>
+          <li>They reduce the statistical precision and power of the analysis</li>
+          <li>Exception: A few algorithms like K-Nearest Neighbors and Naive Bayes can handle missing values directly</li>
+        </ul>
+
+        <h4>Techniques for Handling Missing Values</h4>
+
+        <p><strong>1. Mean Imputation</strong><br>Replace missing numerical values with the mean of the column.</p>
+        <p><em>When to use:</em> Continuous numeric data with approximately normal distribution (no major skew).</p>
+        <p><em>Example (Loan dataset):</em> <code>df['LoanAmount'].fillna(df['LoanAmount'].mean())</code></p>
+        <p><em>Limitation:</em> Sensitive to outliers — a few extreme values distort the mean.</p>
+
+        <p><strong>2. Median Imputation</strong><br>Replace missing values with the median (middle value when sorted).</p>
+        <p><em>When to use:</em> Skewed data or when outliers are present (e.g., house prices, salary data).</p>
+        <p><em>Example:</em> <code>df['Loan_Amount_Term'].fillna(df['Loan_Amount_Term'].median())</code></p>
+        <p><em>Advantage:</em> Robust to outliers — median is not affected by extreme values.</p>
+
+        <p><strong>3. Mode Imputation</strong><br>Replace missing values with the most frequently occurring value.</p>
+        <p><em>When to use:</em> Categorical variables (text/nominal data).</p>
+        <p><em>Example:</em> <code>df['Gender'].fillna(df['Gender'].mode()[0])</code></p>
+
+        <p><strong>4. Constant / Zero Imputation</strong><br>Replace with a fixed value (typically 0 or a meaningful placeholder).</p>
+        <p><em>When to use:</em> When 0 or a default value is semantically meaningful (e.g., 0 dependents).</p>
+        <p><em>Example:</em> <code>df['Dependents'].fillna(0)</code></p>
+
+        <p><strong>5. Deletion Methods</strong></p>
+        <ul>
+          <li><strong>Row Deletion (Listwise):</strong> Remove entire rows with any missing values. Use when &lt;5% of data is missing. Risk: loss of valuable information.</li>
+          <li><strong>Column Deletion:</strong> Remove a column if &gt;70% of its values are missing. <code>df.drop('column', axis=1)</code></li>
+        </ul>
+
+        <p><strong>6. Predictive Modeling (Advanced)</strong><br>Use ML models to predict the missing values based on relationships with other variables. Most accurate but computationally expensive.</p>
+
+        <h4>Comparison Table</h4>
+        <div class="tw"><table>
+          <thead><tr><th>Method</th><th>Best For</th><th>Pros</th><th>Cons</th></tr></thead>
+          <tbody>
+            <tr><td>Mean</td><td>Continuous, normal data</td><td>Simple, fast</td><td>Affected by outliers</td></tr>
+            <tr><td>Median</td><td>Skewed/outlier data</td><td>Robust</td><td>Doesn't use variable relationships</td></tr>
+            <tr><td>Mode</td><td>Categorical data</td><td>Preserves common values</td><td>Can introduce bias</td></tr>
+            <tr><td>Deletion</td><td>Very small % missing</td><td>Clean dataset</td><td>Data loss</td></tr>
+          </tbody>
+        </table></div>
+
+        <h4>Conclusion</h4>
+        <p>Missing value handling is not merely a technical exercise — it directly impacts model accuracy, reliability, and fairness. The choice of technique must be guided by the data distribution, the proportion of missing values, and the nature of the variable. In the Loan Prediction dataset, for example, using mean for LoanAmount and mode for categorical variables like Gender produces a clean, balanced dataset that leads to a more accurate and unbiased model.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q5 -->
+  <div class="qa" id="q5">
+    <div class="qa-h">
+      <span class="qa-num">Q5</span>
+      <div class="qa-q">What are outliers? Discuss methods used for outlier detection and treatment in machine learning.</div>
+      <span class="qa-m">10M</span>
+    </div>
+    <div class="qa-b">
+      <button class="tgl" onclick="toggleAns(this)">▶ Show Model Answer</button>
+      <div class="ans">
+        <h4>Introduction</h4>
+        <p>Clean data is the foundation of any reliable ML model. Among the most disruptive data quality issues are outliers — extreme values that deviate markedly from the rest of the dataset. If not addressed, they can skew statistical measures, distort model training, and lead to inaccurate, unreliable predictions.</p>
+
+        <h4>Definition</h4>
+        <p>An outlier is "an observation that appears to deviate markedly from other members of the sample in which it occurs" (Grubbs, 1969). In statistical terms, it is a data point that lies far outside the range expected based on the distribution of the rest of the data.</p>
+
+        <h4>Causes of Outliers</h4>
+        <ul>
+          <li><strong>Human errors:</strong> Data entry mistakes (e.g., typing 1000 instead of 100)</li>
+          <li><strong>Measurement errors:</strong> Faulty instruments or sensors</li>
+          <li><strong>Data processing errors:</strong> Bugs during data transformation</li>
+          <li><strong>Sampling errors:</strong> Data collected from wrong sources</li>
+          <li><strong>Natural variation:</strong> Genuinely extreme but legitimate values (e.g., a billionaire in an income dataset)</li>
+        </ul>
+
+        <h4>Outlier Detection Methods</h4>
+
+        <p><strong>1. Z-Score Method</strong><br>Measures how many standard deviations a point is from the mean.</p>
+        <div class="fm">Z = (X − μ) / σ<br><span class="fv">If |Z| &gt; 3 → Outlier (beyond ±3 standard deviations)</span></div>
+        <p><em>When to use:</em> When data is approximately normally distributed.</p>
+        <p><em>Example:</em> Salary data. μ=50,000, σ=10,000. An employee with salary 95,000: Z=(95000−50000)/10000=4.5 → Outlier</p>
+
+        <p><strong>2. IQR (Interquartile Range) Method</strong></p>
+        <div class="fm">IQR = Q3 − Q1<br>Lower Bound = Q1 − 1.5 × IQR<br>Upper Bound = Q3 + 1.5 × IQR<br><span class="fv">Values outside [Lower, Upper] = Outliers</span></div>
+        <p><em>When to use:</em> Non-normal distributions; more robust than Z-score for skewed data.</p>
+        <p><em>Detected using:</em> Box plots (whiskers extend to the bounds; points beyond are outliers)</p>
+
+        <p><strong>3. Descriptive Statistics (Pandas describe())</strong><br>A quick check using <code>df.describe()</code> — if Max is 4× the Mean, there may be outliers.</p>
+
+        <p><strong>4. Visualization Methods</strong></p>
+        <ul>
+          <li><strong>Box Plot:</strong> Points beyond whiskers are outliers</li>
+          <li><strong>Scatter Plot:</strong> Points far from the cluster</li>
+          <li><strong>Histogram:</strong> Long tails indicate potential outliers</li>
+        </ul>
+
+        <h4>Outlier Treatment Methods</h4>
+        <div class="tw"><table>
+          <thead><tr><th>Method</th><th>When to Use</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Remove the outlier</strong></td><td>Confirmed data entry error; won't affect sample size significantly</td></tr>
+            <tr><td><strong>Replace with median</strong></td><td>Value is extreme but not erroneous; median is robust</td></tr>
+            <tr><td><strong>Capping (Winsorization)</strong></td><td>Replace with boundary values (Q1−1.5×IQR or Q3+1.5×IQR)</td></tr>
+            <tr><td><strong>Log transformation</strong></td><td>Reduces magnitude of extreme values</td></tr>
+            <tr><td><strong>Keep if valid</strong></td><td>Outlier is legitimate (e.g., a genuine high-value customer)</td></tr>
+          </tbody>
+        </table></div>
+
+        <h4>Impact of Outliers on ML Models</h4>
+        <ul>
+          <li>Linear regression: Skews the regression line significantly</li>
+          <li>Mean: Pulled towards extreme values</li>
+          <li>K-Means: Outlier points become their own clusters, distorting results</li>
+          <li>Z-score scaling: Gets distorted by extreme values</li>
+        </ul>
+
+        <h4>Conclusion</h4>
+        <p>Outlier detection and treatment is a critical, non-negotiable step in data preprocessing. The right approach depends on the cause and context of the outlier. While errors should be corrected or removed, legitimate extreme values may provide valuable insights and should be treated carefully. Combining visualization tools with statistical methods (Z-score + IQR + describe()) provides the most comprehensive outlier analysis.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q6 -->
+  <div class="qa" id="q6">
+    <div class="qa-h">
+      <span class="qa-num">Q6</span>
+      <div class="qa-q">Explain data encoding for categorical variables. What are the different encoding techniques and when should each be used?</div>
+      <span class="qa-m">10M</span>
+    </div>
+    <div class="qa-b">
+      <button class="tgl" onclick="toggleAns(this)">▶ Show Model Answer</button>
+      <div class="ans">
+        <h4>Introduction</h4>
+        <p>Machine learning algorithms are mathematical in nature — they operate on numbers, not text. However, real-world business datasets frequently contain categorical variables such as gender (Male/Female), product category (Electronics/Clothing/Food), or customer rating (Low/Medium/High). Before these variables can be used in ML models, they must be converted to numerical form — a process called encoding.</p>
+
+        <h4>What is Categorical Data?</h4>
+        <p>Categorical variables represent groups or categories without inherent numerical value. Two types:</p>
+        <ul>
+          <li><strong>Nominal:</strong> No natural order (e.g., Color: Red, Blue, Green; City: Delhi, Mumbai)</li>
+          <li><strong>Ordinal:</strong> Has a natural order (e.g., Rating: Low &lt; Medium &lt; High; Education: School &lt; Graduate &lt; Postgraduate)</li>
+        </ul>
+
+        <h4>Encoding Techniques</h4>
+
+        <p><strong>1. Label Encoding</strong><br>Assigns a unique integer to each category. Order is preserved, making it suitable for ordinal data.</p>
+        <div class="tw"><table>
+          <thead><tr><th>Original</th><th>Label Encoded</th></tr></thead>
+          <tbody>
+            <tr><td>Low</td><td>0</td></tr>
+            <tr><td>Medium</td><td>1</td></tr>
+            <tr><td>High</td><td>2</td></tr>
+          </tbody>
+        </table></div>
+        <p><em>When to use:</em> Ordinal variables where order matters</p>
+        <p><em>Risk for nominal data:</em> Introduces false ordering — the algorithm may assume High (2) is twice as important as Low (0)</p>
+
+        <p><strong>2. One-Hot Encoding (OHE)</strong><br>Creates a new binary column for each category. Each row has 1 in the column of its category and 0 elsewhere.</p>
+        <div class="tw"><table>
+          <thead><tr><th>Original</th><th>Red</th><th>Blue</th><th>Green</th></tr></thead>
+          <tbody>
+            <tr><td>Red</td><td>1</td><td>0</td><td>0</td></tr>
+            <tr><td>Blue</td><td>0</td><td>1</td><td>0</td></tr>
+            <tr><td>Green</td><td>0</td><td>0</td><td>1</td></tr>
+          </tbody>
+        </table></div>
+        <p><em>When to use:</em> Nominal data where no order exists; essential for regression models</p>
+        <p><em>Limitation:</em> Creates many columns for high-cardinality variables (100+ categories = 100+ columns)</p>
+        <p><em>Dummy Variable Trap:</em> Use (n−1) columns for n categories to avoid multicollinearity. Drop one column.</p>
+
+        <p><strong>3. Binary Encoding:</strong> Converts categories to binary numbers. More space-efficient than OHE for high-cardinality data.</p>
+        <p><strong>4. Frequency Encoding:</strong> Replace category with its frequency (proportion in the dataset). Preserves cardinality information.</p>
+
+        <h4>Comparison</h4>
+        <div class="tw"><table>
+          <thead><tr><th>Method</th><th>Best For</th><th>Pros</th><th>Cons</th></tr></thead>
+          <tbody>
+            <tr><td>Label</td><td>Ordinal</td><td>Simple, compact</td><td>False ordering for nominal</td></tr>
+            <tr><td>One-Hot</td><td>Nominal, low cardinality</td><td>No false ordering</td><td>Dimensionality explosion</td></tr>
+            <tr><td>Binary</td><td>Nominal, high cardinality</td><td>Space-efficient</td><td>Less interpretable</td></tr>
+          </tbody>
+        </table></div>
+
+        <h4>Example — Loan Dataset</h4>
+        <p>Gender (Male/Female) → One-Hot encoding: Male=1, Female=0 (or drop one column)<br>
+        Loan status (Low/Medium/High risk) → Label encoding: Low=0, Medium=1, High=2</p>
+
+        <h4>Conclusion</h4>
+        <p>Choosing the right encoding technique directly affects model performance. Label Encoding should only be applied when the categorical variable has a natural ordering. For nominal variables, One-Hot Encoding is the standard choice. Applying the wrong encoding can introduce artificial relationships that confuse the algorithm and produce unreliable predictions.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q7 -->
+  <div class="qa" id="q7">
+    <div class="qa-h">
+      <span class="qa-num">Q7</span>
+      <div class="qa-q">Describe k-fold cross-validation. How does it improve model reliability compared to a simple train-test split?</div>
+      <span class="qa-m">10M</span>
+    </div>
+    <div class="qa-b">
+      <button class="tgl" onclick="toggleAns(this)">▶ Show Model Answer</button>
+      <div class="ans">
+        <h4>Introduction</h4>
+        <p>A fundamental challenge in machine learning is building a model that generalizes well to unseen data. Evaluating model performance requires honest estimation, and the method used for evaluation significantly impacts this. While train-test split is the simplest approach, k-fold cross-validation provides a more robust and reliable estimate, especially with limited data.</p>
+
+        <h4>Simple Train-Test Split — Limitations</h4>
+        <ul>
+          <li>Performance estimate depends heavily on which data points end up in the test set (high variance)</li>
+          <li>Wastes data — typically 20-30% of data is never used for training</li>
+          <li>A "lucky" or "unlucky" split can give misleadingly good or bad results</li>
+        </ul>
+
+        <h4>K-Fold Cross-Validation — Definition</h4>
+        <p>K-fold cross-validation is a statistical resampling technique that evaluates model performance by partitioning the data into K equal subsets (folds), training on K-1 folds, and validating on the remaining fold. This is repeated K times until every fold has served as the validation set once.</p>
+
+        <h4>Step-by-Step Process</h4>
+        <ol>
+          <li>Divide the entire dataset into K equal parts (folds). Typical values: K=5 or K=10.</li>
+          <li>In iteration 1: Train on folds 2,3,4,5 → Test on fold 1. Record accuracy.</li>
+          <li>In iteration 2: Train on folds 1,3,4,5 → Test on fold 2. Record accuracy.</li>
+          <li>Repeat until all K folds have been the test set exactly once.</li>
+          <li>Final performance score = Average of all K accuracy scores.</li>
+        </ol>
+        <div class="fm">Final CV Score = (Score₁ + Score₂ + ... + Scoreₖ) / K</div>
+
+        <h4>How It Improves Over Train-Test Split</h4>
+        <div class="tw"><table>
+          <thead><tr><th>Aspect</th><th>Train-Test Split</th><th>K-Fold Cross-Validation</th></tr></thead>
+          <tbody>
+            <tr><td>Data usage</td><td>20-30% always unused</td><td>Every data point used for both training and testing</td></tr>
+            <tr><td>Variance</td><td>High (depends on split)</td><td>Low (averaged across K iterations)</td></tr>
+            <tr><td>Reliability</td><td>Single estimate</td><td>Robust averaged estimate</td></tr>
+            <tr><td>Overfitting risk</td><td>Higher</td><td>Lower</td></tr>
+            <tr><td>Computational cost</td><td>Low</td><td>K times higher</td></tr>
+          </tbody>
+        </table></div>
+
+        <h4>Variants of K-Fold</h4>
+        <ul>
+          <li><strong>Stratified K-Fold:</strong> Maintains class distribution proportions in each fold. Essential for imbalanced datasets (e.g., fraud detection with 99% non-fraud, 1% fraud).</li>
+          <li><strong>Repeated K-Fold:</strong> Runs K-Fold multiple times with different random seeds for even more stable estimates.</li>
+          <li><strong>LOOCV (Leave-One-Out CV):</strong> K = n (total samples). Each iteration uses n-1 samples for training, 1 for testing. Lowest variance but highest computational cost.</li>
+        </ul>
+
+        <h4>Choosing K</h4>
+        <ul>
+          <li>K=5: Faster, standard for large datasets</li>
+          <li>K=10: Standard choice, excellent bias-variance balance</li>
+          <li>K=n: Best for very small datasets, computationally expensive</li>
+        </ul>
+
+        <h4>Limitations</h4>
+        <ul>
+          <li>K times the computational cost of a single train-test split</li>
+          <li>Not ideal for time-series data (temporal ordering must be preserved)</li>
+          <li>Risk of data leakage if preprocessing is done before splitting</li>
+        </ul>
+
+        <h4>Conclusion</h4>
+        <p>K-fold cross-validation is the gold standard for model evaluation, especially in scenarios with limited data. By ensuring every data point is used for both training and testing, and averaging performance across multiple splits, it provides a far more reliable and unbiased estimate of how the model will perform on truly unseen data — reducing the risk of both overfitting and misleadingly optimistic performance reports.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q8 -->
+  <div class="qa" id="q8">
+    <div class="qa-h">
+      <span class="qa-num">Q8</span>
+      <div class="qa-q">Explain the following evaluation metrics with formulas: Accuracy, Precision, Recall, F1-Score, ROC Curve & AUC.</div>
+      <span class="qa-m">10M</span>
+    </div>
+    <div class="qa-b">
+      <button class="tgl" onclick="toggleAns(this)">▶ Show Model Answer</button>
+      <div class="ans">
+        <h4>Introduction</h4>
+        <p>Once a machine learning model is trained, its performance must be objectively measured. Evaluation metrics quantify how well the model predicts outcomes on unseen data. For classification models, the confusion matrix forms the foundation from which all key metrics are derived.</p>
+
+        <h4>The Confusion Matrix</h4>
+        <p>A 2×2 table comparing predicted vs actual values:</p>
+        <ul>
+          <li><strong>TP (True Positive):</strong> Correctly predicted positive (predicted YES, actual YES)</li>
+          <li><strong>TN (True Negative):</strong> Correctly predicted negative (predicted NO, actual NO)</li>
+          <li><strong>FP (False Positive / Type I Error):</strong> Predicted YES, actual NO — "False alarm"</li>
+          <li><strong>FN (False Negative / Type II Error):</strong> Predicted NO, actual YES — "Missed detection"</li>
+        </ul>
+
+        <h4>1. Accuracy</h4>
+        <div class="fm">Accuracy = (TP + TN) / (TP + TN + FP + FN)</div>
+        <p><em>Definition:</em> Proportion of all correctly classified instances.</p>
+        <p><em>Use when:</em> Classes are balanced (roughly equal positive and negative samples).</p>
+        <p><em>Limitation:</em> Misleading with imbalanced classes. E.g., if 99% are Class A, a model predicting "always Class A" has 99% accuracy but is useless.</p>
+        <p><em>Example:</em> TP=80, TN=70, FP=10, FN=20 → Accuracy = 150/180 = 83.3%</p>
+
+        <h4>2. Precision</h4>
+        <div class="fm">Precision = TP / (TP + FP)</div>
+        <p><em>Definition:</em> Of all instances predicted as positive, what proportion is actually positive?</p>
+        <p><em>Use when:</em> The cost of False Positives is high. You want to be very sure before predicting "positive."</p>
+        <p><em>Business Example:</em> Credit limit reduction — wrongly reducing a good customer's credit (FP) causes customer dissatisfaction. Maximize precision.</p>
+
+        <h4>3. Recall (Sensitivity / True Positive Rate)</h4>
+        <div class="fm">Recall = TP / (TP + FN)</div>
+        <p><em>Definition:</em> Of all actual positives, what proportion did the model correctly identify?</p>
+        <p><em>Use when:</em> The cost of False Negatives is high. Missing a positive is dangerous.</p>
+        <p><em>Business Example:</em> Covid-19 detection — missing a sick patient (FN) is life-threatening. Maximize recall.</p>
+
+        <h4>4. F1 Score</h4>
+        <div class="fm">F1 = 2 × (Precision × Recall) / (Precision + Recall)<br><span class="fv">Harmonic mean of Precision and Recall</span></div>
+        <p><em>Definition:</em> Combines precision and recall into a single metric — the harmonic mean.</p>
+        <p><em>Range:</em> 0 to 1. Closer to 1 = better performance.</p>
+        <p><em>Use when:</em> You need a balance of both precision and recall (e.g., fraud detection, spam filtering).</p>
+        <p><em>Why harmonic mean?</em> It penalizes extreme differences between P and R more than the arithmetic mean.</p>
+
+        <h4>5. ROC Curve & AUC</h4>
+        <p><strong>ROC (Receiver Operating Characteristic) Curve:</strong> A graph that plots the performance of a binary classifier at all classification thresholds.</p>
+        <ul>
+          <li>Y-axis: TPR (Recall / Sensitivity)</li>
+          <li>X-axis: FPR (False Positive Rate = FP / (FP + TN)) = 1 − Specificity</li>
+          <li>The curve shows the tradeoff: increasing TPR also increases FPR</li>
+        </ul>
+        <p><strong>AUC (Area Under the ROC Curve):</strong></p>
+        <ul>
+          <li>Single number measuring the overall performance across all thresholds</li>
+          <li>AUC = 1.0 → Perfect classifier (always gets it right)</li>
+          <li>AUC = 0.5 → Random guessing (no discrimination ability)</li>
+          <li>AUC &lt; 0.5 → Worse than random</li>
+          <li>Comparing classifiers: Model A (AUC=0.90) is better than Model B (AUC=0.75)</li>
+        </ul>
+        <p><em>Best for:</em> Binary classification; comparing multiple classifiers on the same dataset.</p>
+
+        <h4>Summary Table</h4>
+        <div class="tw"><table>
+          <thead><tr><th>Metric</th><th>Formula</th><th>Focus</th><th>Use When</th></tr></thead>
+          <tbody>
+            <tr><td>Accuracy</td><td>(TP+TN)/Total</td><td>Overall correctness</td><td>Balanced classes</td></tr>
+            <tr><td>Precision</td><td>TP/(TP+FP)</td><td>Quality of positive predictions</td><td>FP cost is high</td></tr>
+            <tr><td>Recall</td><td>TP/(TP+FN)</td><td>Coverage of actual positives</td><td>FN cost is high</td></tr>
+            <tr><td>F1 Score</td><td>2PR/(P+R)</td><td>P and R balance</td><td>Imbalanced classes</td></tr>
+            <tr><td>AUC</td><td>Area under ROC</td><td>Overall discrimination</td><td>Binary comparison</td></tr>
+          </tbody>
+        </table></div>
+
+        <h4>Conclusion</h4>
+        <p>No single metric tells the complete story. The choice of evaluation metric must align with business objectives and the relative costs of different types of errors. In healthcare, maximize recall; in customer credit, maximize precision; for a balanced view, use F1 Score; for overall model comparison, use AUC.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q9 -->
+  <div class="qa" id="q9">
+    <div class="qa-h">
+      <span class="qa-num">Q9</span>
+      <div class="qa-q">What is Association Rule Mining? Explain Market Basket Analysis with a practical retail business example.</div>
+      <span class="qa-m">10M</span>
+    </div>
+    <div class="qa-b">
+      <button class="tgl" onclick="toggleAns(this)">▶ Show Model Answer</button>
+      <div class="ans">
+        <h4>Introduction</h4>
+        <p>In the age of data-driven retail, understanding what customers buy together is as valuable as knowing who they are. Association Rule Mining (ARM) is the unsupervised ML technique that powers this capability — discovering hidden patterns in transaction data to reveal which products are frequently purchased together, enabling smarter store layout, targeted promotions, and personalized recommendations.</p>
+
+        <h4>Definition</h4>
+        <p>Association Rule Mining is an unsupervised machine learning technique used for discovering interesting relationships, frequent patterns, associations, or correlations between variables in large datasets. It finds "if-then" rules of the form: <strong>If {Item X} → Then {Item Y}</strong>.</p>
+        <p><em>Example:</em> {Bread, Milk} → {Butter} means customers who buy Bread and Milk together tend to also buy Butter.</p>
+
+        <h4>Key Terminology</h4>
+        <div class="tw"><table>
+          <thead><tr><th>Term</th><th>Definition</th><th>Example</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Antecedent</strong></td><td>The IF part (left side of rule)</td><td>{Bread, Milk}</td></tr>
+            <tr><td><strong>Consequent</strong></td><td>The THEN part (right side)</td><td>{Butter}</td></tr>
+            <tr><td><strong>Itemset</strong></td><td>Group of items in a rule</td><td>{Milk, Bread} = 2-itemset</td></tr>
+            <tr><td><strong>Frequent Itemset</strong></td><td>Itemset appearing ≥ min support</td><td>{Bread, Milk} in 30% of transactions</td></tr>
+            <tr><td><strong>Min Support</strong></td><td>Threshold for frequency</td><td>At least 2 out of 10 transactions</td></tr>
+            <tr><td><strong>Min Confidence</strong></td><td>Threshold for rule validity</td><td>At least 60% of the time</td></tr>
+          </tbody>
+        </table></div>
+
+        <h4>The Three Evaluation Metrics</h4>
+        <div class="fm">Support(A→B) = Freq(A ∩ B) / Total Transactions<br><span class="fv">How frequently A and B appear TOGETHER</span></div>
+        <div class="fm">Confidence(A→B) = Freq(A ∩ B) / Freq(A)<br><span class="fv">Given A is bought, what % of time B is also bought</span></div>
+        <div class="fm">Lift(A→B) = Confidence(A→B) / Support(B)<br><span class="fv">Lift &gt;1 = positive | =1 = independent | &lt;1 = negative association</span></div>
+
+        <h4>Apriori Algorithm</h4>
+        <p>The most common ARM algorithm, based on the <strong>antimonotone (downward closure) property:</strong> "If an itemset is infrequent, all its supersets must also be infrequent." This allows the algorithm to prune the search space dramatically.</p>
+        <p><strong>Steps:</strong> Count 1-itemsets → Prune by min support → Generate 2-itemsets → Prune → Repeat → Generate association rules from frequent itemsets → Filter by min confidence.</p>
+
+        <h4>Market Basket Analysis — Retail Example</h4>
+        <p><strong>Scenario:</strong> A supermarket analyzes 1,000 daily transactions. They want to find products frequently bought together to improve product placement and create bundle promotions.</p>
+        <div class="tw"><table>
+          <thead><tr><th>Rule Found</th><th>Support</th><th>Confidence</th><th>Lift</th><th>Business Action</th></tr></thead>
+          <tbody>
+            <tr><td>{Bread} → {Butter}</td><td>30%</td><td>70%</td><td>1.5</td><td>Place Butter next to Bread</td></tr>
+            <tr><td>{Diapers} → {Beer}</td><td>25%</td><td>65%</td><td>1.8</td><td>Create a "Dad's Weekend" bundle</td></tr>
+            <tr><td>{Pasta} → {Sauce}</td><td>40%</td><td>80%</td><td>2.0</td><td>Bundle offer: Pasta + Sauce discount</td></tr>
+          </tbody>
+        </table></div>
+        <p><strong>Interpretation of Lift = 2.0 for {Pasta → Sauce}:</strong> Customers who buy Pasta are 2 times more likely to also buy Sauce than a random customer would be. This is a strong positive association.</p>
+
+        <h4>Business Applications</h4>
+        <ul>
+          <li><strong>Retail:</strong> Product placement, cross-selling, shelf optimization (Amazon's "also bought" feature)</li>
+          <li><strong>Banking:</strong> Cross-selling — customers who open savings accounts often also want a debit card</li>
+          <li><strong>Healthcare:</strong> Disease-symptom pattern analysis, medication co-prescriptions</li>
+          <li><strong>E-commerce:</strong> Dynamic product recommendations, bundle creation</li>
+          <li><strong>Technology:</strong> Google's autocomplete suggestions use similar pattern mining</li>
+        </ul>
+
+        <h4>Conclusion</h4>
+        <p>Association Rule Mining transforms raw transactional data into actionable business intelligence. By quantifying the strength of item relationships through Support, Confidence, and Lift, businesses can design smarter stores, more effective promotions, and personalized shopping experiences — ultimately increasing basket size, customer satisfaction, and revenue.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Q10 -->
+  <div class="qa" id="q10">
+    <div class="qa-h">
+      <span class="qa-num">Q10</span>
+      <div class="qa-q">Discuss the ethical considerations and challenges in applying Machine Learning in business environments.</div>
+      <span class="qa-m">10M</span>
+    </div>
+    <div class="qa-b">
+      <button class="tgl" onclick="toggleAns(this)">▶ Show Model Answer</button>
+      <div class="ans">
+        <h4>Introduction</h4>
+        <p>As machine learning becomes increasingly embedded in high-stakes business decisions — hiring, lending, healthcare diagnosis, and criminal justice — its ethical implications have moved from academic debate to urgent business priority. Deploying ML irresponsibly can harm individuals, violate regulations, and expose organizations to significant legal and reputational risks. Responsible ML requires balancing technical capability with ethical accountability.</p>
+
+        <h4>1. Bias and Fairness</h4>
+        <p>ML models learn from historical data. If that data reflects existing societal biases, the model will perpetuate and even amplify them.</p>
+        <p><em>Example:</em> A hiring algorithm trained on historical data may learn to prefer male candidates if historically more men were hired — discriminating against equally qualified women.</p>
+        <p><em>Business Impact:</em> Legal liability, brand damage, loss of talent diversity, regulatory violations (e.g., EEOC, GDPR).</p>
+        <p><em>Mitigation:</em> Use diverse, representative training data; conduct fairness audits; apply bias detection algorithms.</p>
+
+        <h4>2. Privacy and Data Security</h4>
+        <p>ML models require large amounts of personal data — customer demographics, purchase histories, health records, location data.</p>
+        <p><em>Concerns:</em> Unauthorized data collection, lack of user consent, data breaches, re-identification of anonymized data.</p>
+        <p><em>Examples:</em> Cambridge Analytica scandal; facial recognition databases built without consent.</p>
+        <p><em>Mitigation:</em> GDPR compliance, data anonymization, federated learning, explicit consent mechanisms.</p>
+
+        <h4>3. Lack of Transparency (The "Black Box" Problem)</h4>
+        <p>Complex models (neural networks, ensemble methods) make decisions that cannot be easily explained to non-technical stakeholders.</p>
+        <p><em>Problem:</em> A loan applicant denied credit by an ML model has the right to know why. A "black box" cannot explain this.</p>
+        <p><em>Mitigation:</em> Use Explainable AI (XAI) tools like LIME and SHAP; prefer interpretable models (decision trees) for regulated industries.</p>
+
+        <h4>4. Accountability and Responsibility</h4>
+        <p>When an ML model makes a harmful decision, who is responsible? The data scientist? The company? The algorithm itself?</p>
+        <p><em>Example:</em> An autonomous vehicle algorithm that causes an accident — who bears liability?</p>
+        <p><em>Mitigation:</em> Clear governance frameworks, model documentation, human-in-the-loop systems for critical decisions.</p>
+
+        <h4>5. Job Displacement</h4>
+        <p>Automation driven by ML replaces certain human jobs — particularly repetitive, data-entry, or rule-based roles.</p>
+        <p><em>Business challenge:</em> Workforce reskilling, managing transitions, maintaining employee morale.</p>
+        <p><em>Counter-argument:</em> ML also creates new jobs (data scientists, ML engineers, AI ethicists).</p>
+
+        <h4>6. Data Quality and Representation</h4>
+        <p>ML is only as good as its data. Poor quality, incomplete, or unrepresentative data produces unreliable models.</p>
+        <p><em>Example:</em> A medical diagnosis model trained only on data from one demographic may perform poorly for others.</p>
+
+        <h4>Summary Table</h4>
+        <div class="tw"><table>
+          <thead><tr><th>Ethical Challenge</th><th>Risk</th><th>Mitigation</th></tr></thead>
+          <tbody>
+            <tr><td>Bias/Fairness</td><td>Discrimination, legal action</td><td>Diverse data, fairness audits</td></tr>
+            <tr><td>Privacy</td><td>Data breaches, regulatory fines</td><td>GDPR, anonymization</td></tr>
+            <tr><td>Transparency</td><td>No accountability for decisions</td><td>XAI, interpretable models</td></tr>
+            <tr><td>Accountability</td><td>Unclear liability</td><td>Governance frameworks</td></tr>
+            <tr><td>Job Displacement</td><td>Workforce disruption</td><td>Reskilling programs</td></tr>
+          </tbody>
+        </table></div>
+
+        <h4>Conclusion</h4>
+        <p>Ethical ML is not merely a compliance requirement — it is a business imperative. Organizations that proactively address bias, protect privacy, maintain transparency, and establish clear accountability frameworks build greater trust with customers, regulators, and employees. As ML systems become more pervasive, the businesses that succeed will be those that deploy these powerful tools responsibly, fairly, and with genuine respect for human values.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ NUMERICALS ═══════════════════════════ -->
+<section class="sec" id="n-stats">
+  <div class="sh"><span class="sn">NUM</span><h2>Numerical Problems — Fully Solved</h2></div>
+
+  <h3 id="n-stats">Type 1: Statistics (Mean, Median, Mode, IQR, SD)</h3>
+  <div class="qa">
+    <div class="qa-h">
+      <span class="qa-num">STATS NUM 1</span>
+      <div class="qa-q">Find Mean, Median, Mode, Range, Variance, SD, Q1, Q3, IQR for: 2, 3, 7, 1, 8, 5, 6, 4, 3, 9, 4, 3, 8, 9</div>
+      <span class="qa-m">5M</span>
+    </div>
+    <div class="qa-b">
+      <button class="tgl" onclick="toggleAns(this)">▶ Show Full Solution</button>
+      <div class="ans">
+        <h4>Step 1: Sort the data</h4>
+        <p>1, 2, 3, 3, 3, 4, 4, 5, 6, 7, 8, 8, 9, 9 — n = 14</p>
+        <h4>Step 2: Central Tendency</h4>
+        <div class="fm">Mean = Σx/n = (1+2+3+3+3+4+4+5+6+7+8+8+9+9)/14 = 72/14 = <strong>5.14</strong></div>
+        <div class="fm">Median (n=14, even): average of 7th and 8th values = (4+5)/2 = <strong>4.5</strong></div>
+        <div class="fm">Mode = <strong>3</strong> (appears 3 times, most frequent)</div>
+        <h4>Step 3: Dispersion</h4>
+        <div class="fm">Range = Max − Min = 9 − 1 = <strong>8</strong></div>
+        <div class="fm">Q1 = Median of lower half (1,2,3,3,3,4,4) = <strong>3</strong><br>Q3 = Median of upper half (5,6,7,8,8,9,9) = <strong>8</strong><br>IQR = Q3 − Q1 = 8 − 3 = <strong>5</strong></div>
+        <div class="fm">Variance = Σ(x−μ)²/n<br>= [(1-5.14)²+(2-5.14)²+...+(9-5.14)²] / 14<br>≈ <strong>5.84</strong><br>SD = √5.84 ≈ <strong>2.42</strong></div>
+      </div>
+    </div>
+  </div>
+
+  <h3 id="n-metrics">Type 2: Evaluation Metrics (Confusion Matrix)</h3>
+  <div class="qa">
+    <div class="qa-h">
+      <span class="qa-num">METRICS NUM 1</span>
+      <div class="qa-q">A fraud detection model produces: TP=90, TN=850, FP=40, FN=20. Calculate Accuracy, Precision, Recall, F1 Score, and Specificity. State which metric is most important and why.</div>
+      <span class="qa-m">10M</span>
+    </div>
+    <div class="qa-b">
+      <button class="tgl" onclick="toggleAns(this)">▶ Show Full Solution</button>
+      <div class="ans">
+        <h4>Total = 90 + 850 + 40 + 20 = 1000</h4>
+        <div class="fm">Accuracy = (TP+TN)/Total = (90+850)/1000 = 940/1000 = <strong>94%</strong></div>
+        <div class="fm">Precision = TP/(TP+FP) = 90/(90+40) = 90/130 = <strong>0.692 = 69.2%</strong></div>
+        <div class="fm">Recall = TP/(TP+FN) = 90/(90+20) = 90/110 = <strong>0.818 = 81.8%</strong></div>
+        <div class="fm">F1 Score = 2×(0.692×0.818)/(0.692+0.818)<br>= 2×0.566/1.51 = 1.132/1.51 = <strong>0.750 = 75%</strong></div>
+        <div class="fm">Specificity = TN/(TN+FP) = 850/(850+40) = 850/890 = <strong>0.955 = 95.5%</strong></div>
+        <p><strong>Most Important Metric:</strong> For fraud detection, <strong>Recall (81.8%)</strong> is most critical. Missing a fraudulent transaction (FN) costs the bank money and harms customers. A false negative (predicting "not fraud" when it is fraud) is far more costly than a false alarm (FP). Therefore, we prioritize maximizing Recall.</p>
+        <p>However, note that Accuracy (94%) appears high primarily because the dataset is imbalanced — 94% are legitimate transactions. Accuracy alone would be misleading here.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="qa">
+    <div class="qa-h">
+      <span class="qa-num">METRICS NUM 2 — Regression Metrics</span>
+      <div class="qa-q">Actual values: [10, 20, 30, 40, 50]. Predicted values: [12, 18, 33, 38, 52]. Calculate MAE, MSE, RMSE.</div>
+      <span class="qa-m">5M</span>
+    </div>
+    <div class="qa-b">
+      <button class="tgl" onclick="toggleAns(this)">▶ Show Full Solution</button>
+      <div class="ans">
+        <div class="tw"><table>
+          <thead><tr><th>Actual (y)</th><th>Predicted (ŷ)</th><th>Error (y−ŷ)</th><th>|Error|</th><th>Error²</th></tr></thead>
+          <tbody>
+            <tr><td>10</td><td>12</td><td>−2</td><td>2</td><td>4</td></tr>
+            <tr><td>20</td><td>18</td><td>2</td><td>2</td><td>4</td></tr>
+            <tr><td>30</td><td>33</td><td>−3</td><td>3</td><td>9</td></tr>
+            <tr><td>40</td><td>38</td><td>2</td><td>2</td><td>4</td></tr>
+            <tr><td>50</td><td>52</td><td>−2</td><td>2</td><td>4</td></tr>
+            <tr><td colspan="3"><strong>Sum</strong></td><td><strong>11</strong></td><td><strong>25</strong></td></tr>
+          </tbody>
+        </table></div>
+        <div class="fm">MAE = Σ|Error| / n = 11/5 = <strong>2.2</strong></div>
+        <div class="fm">MSE = ΣError² / n = 25/5 = <strong>5.0</strong></div>
+        <div class="fm">RMSE = √MSE = √5 = <strong>2.236</strong></div>
+        <p><strong>Interpretation:</strong> On average, the model's predictions are off by 2.2 units (MAE). The RMSE of 2.24 penalizes the larger error (−3) slightly more.</p>
+      </div>
+    </div>
+  </div>
+
+  <h3 id="n-regression">Type 3: Linear Regression (b₀, b₁, Ŷ)</h3>
+  <div class="qa">
+    <div class="qa-h">
+      <span class="qa-num">REGRESSION NUM 1</span>
+      <div class="qa-q">Given data: X = [1,2,3,4,5], Y = [2,4,5,4,5]. Find the regression equation (b₀, b₁) and predict Y for X=6. Calculate R².</div>
+      <span class="qa-m">10M</span>
+    </div>
+    <div class="qa-b">
+      <button class="tgl" onclick="toggleAns(this)">▶ Show Full Solution</button>
+      <div class="ans">
+        <p>X̄ = (1+2+3+4+5)/5 = 3 | Ȳ = (2+4+5+4+5)/5 = 4</p>
+        <div class="tw"><table>
+          <thead><tr><th>X</th><th>Y</th><th>X−X̄</th><th>Y−Ȳ</th><th>(X−X̄)(Y−Ȳ)</th><th>(X−X̄)²</th><th>Ŷ</th><th>(Y−Ŷ)²</th><th>(Y−Ȳ)²</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>2</td><td>−2</td><td>−2</td><td>4</td><td>4</td><td>2.8</td><td>0.64</td><td>4</td></tr>
+            <tr><td>2</td><td>4</td><td>−1</td><td>0</td><td>0</td><td>1</td><td>3.4</td><td>0.36</td><td>0</td></tr>
+            <tr><td>3</td><td>5</td><td>0</td><td>1</td><td>0</td><td>0</td><td>4.0</td><td>1.00</td><td>1</td></tr>
+            <tr><td>4</td><td>4</td><td>1</td><td>0</td><td>0</td><td>1</td><td>4.6</td><td>0.36</td><td>0</td></tr>
+            <tr><td>5</td><td>5</td><td>2</td><td>1</td><td>2</td><td>4</td><td>5.2</td><td>0.04</td><td>1</td></tr>
+            <tr><td><strong>Σ</strong></td><td>20</td><td>0</td><td>0</td><td><strong>6</strong></td><td><strong>10</strong></td><td></td><td><strong>2.4</strong></td><td><strong>6</strong></td></tr>
+          </tbody>
+        </table></div>
+        <div class="fm">b₁ = Σ(X−X̄)(Y−Ȳ) / Σ(X−X̄)² = 6/10 = <strong>0.6</strong></div>
+        <div class="fm">b₀ = Ȳ − b₁ × X̄ = 4 − (0.6 × 3) = 4 − 1.8 = <strong>2.2</strong></div>
+        <div class="fm">Regression Equation: <strong>Ŷ = 2.2 + 0.6X</strong></div>
+        <div class="fm">Predict for X=6: Ŷ = 2.2 + 0.6(6) = 2.2 + 3.6 = <strong>5.8</strong></div>
+        <div class="fm">R² = 1 − SS_res/SS_tot = 1 − 2.4/6 = 1 − 0.4 = <strong>0.6 (60%)</strong></div>
+        <p><strong>Interpretation:</strong> b₁=0.6 → For every 1 unit increase in X, Y increases by 0.6 units. R²=0.60 → 60% of variation in Y is explained by X.</p>
+      </div>
+    </div>
+  </div>
+
+  <h3 id="n-kmeans">Type 4: K-Means Clustering</h3>
+  <div class="qa">
+    <div class="qa-h">
+      <span class="qa-num">K-MEANS NUM 1</span>
+      <div class="qa-q">Data: a(1,3), b(3,3), c(4,3), d(5,3), e(1,2), f(4,2), g(1,1), h(2,1). K=2, C1=(1,1), C2=(2,1). Perform 1 iteration.</div>
+      <span class="qa-m">10M</span>
+    </div>
+    <div class="qa-b">
+      <button class="tgl" onclick="toggleAns(this)">▶ Show Full Solution</button>
+      <div class="ans">
+        <h4>Iteration 1: Calculate Euclidean distances to C1(1,1) and C2(2,1)</h4>
+        <div class="tw"><table>
+          <thead><tr><th>Point</th><th>x</th><th>y</th><th>ED from C1(1,1)</th><th>ED from C2(2,1)</th><th>Cluster</th></tr></thead>
+          <tbody>
+            <tr><td>a</td><td>1</td><td>3</td><td>√(0+4) = <strong>2.00</strong></td><td>√(1+4) = 2.24</td><td style="color:var(--accent)">C1</td></tr>
+            <tr><td>b</td><td>3</td><td>3</td><td>√(4+4) = 2.83</td><td>√(1+4) = <strong>2.24</strong></td><td style="color:var(--accent2)">C2</td></tr>
+            <tr><td>c</td><td>4</td><td>3</td><td>√(9+4) = 3.61</td><td>√(4+4) = <strong>2.83</strong></td><td style="color:var(--accent2)">C2</td></tr>
+            <tr><td>d</td><td>5</td><td>3</td><td>√(16+4) = 4.47</td><td>√(9+4) = <strong>3.61</strong></td><td style="color:var(--accent2)">C2</td></tr>
+            <tr><td>e</td><td>1</td><td>2</td><td>√(0+1) = <strong>1.00</strong></td><td>√(1+1) = 1.41</td><td style="color:var(--accent)">C1</td></tr>
+            <tr><td>f</td><td>4</td><td>2</td><td>√(9+1) = 3.16</td><td>√(4+1) = <strong>2.24</strong></td><td style="color:var(--accent2)">C2</td></tr>
+            <tr><td>g</td><td>1</td><td>1</td><td>√(0+0) = <strong>0.00</strong></td><td>√(1+0) = 1.00</td><td style="color:var(--accent)">C1</td></tr>
+            <tr><td>h</td><td>2</td><td>1</td><td>√(1+0) = 1.00</td><td>√(0+0) = <strong>0.00</strong></td><td style="color:var(--accent2)">C2</td></tr>
+          </tbody>
+        </table></div>
+        <p><strong>Cluster 1 (C1):</strong> {a, e, g} | <strong>Cluster 2 (C2):</strong> {b, c, d, f, h}</p>
+        <h4>Recalculate Centroids</h4>
+        <div class="fm">New C1 = ((1+1+1)/3, (3+2+1)/3) = (3/3, 6/3) = <strong>(1, 2)</strong></div>
+        <div class="fm">New C2 = ((3+4+5+4+2)/5, (3+3+3+2+1)/5) = (18/5, 12/5) = <strong>(3.6, 2.4)</strong></div>
+        <p>Repeat with C1=(1,2) and C2=(3.6,2.4) until no reassignment occurs (convergence).</p>
+        <div class="tip"><span class="ic">📝</span><div class="tc"><strong>Exam tip:</strong> Always show the full distance table. Even if you can't complete iteration 2, you get marks for the table + centroid formulas.</div></div>
+      </div>
+    </div>
+  </div>
+
+  <h3 id="n-apriori">Type 5: Apriori Algorithm</h3>
+  <div class="qa">
+    <div class="qa-h">
+      <span class="qa-num">APRIORI NUM 1</span>
+      <div class="qa-q">Transactions: T1:{I1,I2,I5} T2:{I2,I4} T3:{I2,I3} T4:{I1,I2,I4} T5:{I1,I3} T6:{I2,I3}. Min Support=2, Min Confidence=50%. Find frequent itemsets and association rules.</div>
+      <span class="qa-m">10M</span>
+    </div>
+    <div class="qa-b">
+      <button class="tgl" onclick="toggleAns(this)">▶ Show Full Solution</button>
+      <div class="ans">
+        <h4>Step 1: Count 1-itemsets (6 transactions)</h4>
+        <div class="tw"><table>
+          <thead><tr><th>Item</th><th>Appears in</th><th>Count</th><th>≥ Min Sup (2)?</th></tr></thead>
+          <tbody>
+            <tr><td>I1</td><td>T1, T4, T5</td><td>3</td><td>✅ Keep → L1</td></tr>
+            <tr><td>I2</td><td>T1,T2,T3,T4,T6</td><td>5</td><td>✅ Keep → L1</td></tr>
+            <tr><td>I3</td><td>T3, T5, T6</td><td>3</td><td>✅ Keep → L1</td></tr>
+            <tr><td>I4</td><td>T2, T4</td><td>2</td><td>✅ Keep → L1</td></tr>
+            <tr><td>I5</td><td>T1 only</td><td>1</td><td>❌ Remove (below 2)</td></tr>
+          </tbody>
+        </table></div>
+        <p><strong>L1 = {I1, I2, I3, I4}</strong></p>
+
+        <h4>Step 2: Generate C2 (all pairs from L1)</h4>
+        <div class="tw"><table>
+          <thead><tr><th>2-Itemset</th><th>Transactions</th><th>Count</th><th>≥2?</th></tr></thead>
+          <tbody>
+            <tr><td>{I1, I2}</td><td>T1, T4</td><td>2</td><td>✅ L2</td></tr>
+            <tr><td>{I1, I3}</td><td>T5 only</td><td>1</td><td>❌</td></tr>
+            <tr><td>{I1, I4}</td><td>T4 only</td><td>1</td><td>❌</td></tr>
+            <tr><td>{I2, I3}</td><td>T3, T6</td><td>2</td><td>✅ L2</td></tr>
+            <tr><td>{I2, I4}</td><td>T2, T4</td><td>2</td><td>✅ L2</td></tr>
+            <tr><td>{I3, I4}</td><td>None</td><td>0</td><td>❌</td></tr>
+          </tbody>
+        </table></div>
+        <p><strong>L2 = {{I1,I2}, {I2,I3}, {I2,I4}}</strong></p>
+        <p>No 3-itemset meets minimum support → Stop. No L3.</p>
+
+        <h4>Step 3: Generate Association Rules (min confidence = 50%)</h4>
+        <p><strong>From {I1,I2} — Support = 2:</strong></p>
+        <div class="fm">Confidence(I1→I2) = Sup{I1,I2}/Sup{I1} = 2/3 = <strong>66.7% ✅</strong></div>
+        <div class="fm">Confidence(I2→I1) = Sup{I1,I2}/Sup{I2} = 2/5 = <strong>40% ❌</strong></div>
+        <p><strong>From {I2,I3} — Support = 2:</strong></p>
+        <div class="fm">Confidence(I2→I3) = 2/5 = <strong>40% ❌</strong></div>
+        <div class="fm">Confidence(I3→I2) = 2/3 = <strong>66.7% ✅</strong></div>
+        <p><strong>From {I2,I4} — Support = 2:</strong></p>
+        <div class="fm">Confidence(I2→I4) = 2/5 = <strong>40% ❌</strong></div>
+        <div class="fm">Confidence(I4→I2) = 2/2 = <strong>100% ✅</strong></div>
+        <div class="card ca" style="margin-top:12px;">
+          <strong>Final Valid Rules (confidence ≥ 50%):</strong>
+          <ul style="margin-top:8px;">
+            <li>I1 → I2 (confidence = 66.7%)</li>
+            <li>I3 → I2 (confidence = 66.7%)</li>
+            <li>I4 → I2 (confidence = 100%) — Strongest!</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ FORMULA SHEET ═══════════════════════════ -->
+<section class="sec" id="formulas">
+  <div class="sh"><span class="sn">§F</span><h2>Complete Formula Sheet</h2></div>
+
+  <h3>Statistics</h3>
+  <div class="g2">
+    <div class="fm">Mean = Σx / n</div>
+    <div class="fm">Median = middle value (sorted data)</div>
+    <div class="fm">Mode = most frequent value</div>
+    <div class="fm">Range = Max − Min</div>
+    <div class="fm">Variance = Σ(x−μ)² / n</div>
+    <div class="fm">SD = √Variance</div>
+    <div class="fm">IQR = Q3 − Q1</div>
+    <div class="fm">Z-Score = (X − μ) / σ<br><span class="fv">|Z| &gt; 3 = Outlier</span></div>
+  </div>
+
+  <h3>Outlier Bounds (IQR)</h3>
+  <div class="g2">
+    <div class="fm">Lower Bound = Q1 − 1.5 × IQR</div>
+    <div class="fm">Upper Bound = Q3 + 1.5 × IQR</div>
+  </div>
+
+  <h3>Classification Metrics</h3>
+  <div class="g2">
+    <div class="fm">Accuracy = (TP+TN) / (TP+TN+FP+FN)</div>
+    <div class="fm">Precision = TP / (TP + FP)</div>
+    <div class="fm">Recall = TP / (TP + FN)</div>
+    <div class="fm">Specificity = TN / (TN + FP)</div>
+    <div class="fm">F1 = 2 × P × R / (P + R)<br><span class="fv">= 2TP / (2TP + FP + FN)</span></div>
+    <div class="fm">FPR = FP / (FP + TN)</div>
+  </div>
+
+  <h3>Regression</h3>
+  <div class="g2">
+    <div class="fm">y = b₀ + b₁x</div>
+    <div class="fm">b₁ = Σ(X−X̄)(Y−Ȳ) / Σ(X−X̄)²</div>
+    <div class="fm">b₀ = Ȳ − b₁ × X̄</div>
+    <div class="fm">MAE = Σ|y−ŷ| / n</div>
+    <div class="fm">MSE = Σ(y−ŷ)² / n</div>
+    <div class="fm">RMSE = √MSE</div>
+    <div class="fm">R² = 1 − SS_res/SS_tot<br><span class="fv">Range 0–1. Closer to 1 = better.</span></div>
+  </div>
+
+  <h3>Association Rules</h3>
+  <div class="g3">
+    <div class="fm">Support = Freq(A∩B) / N</div>
+    <div class="fm">Confidence(A→B) = Freq(A∩B) / Freq(A)</div>
+    <div class="fm">Lift = Confidence / Support(B)</div>
+  </div>
+
+  <h3>Clustering</h3>
+  <div class="g2">
+    <div class="fm">Euclidean = √[(x₁−x₂)² + (y₁−y₂)²]</div>
+    <div class="fm">New Centroid = (mean of all x, mean of all y)</div>
+  </div>
+
+  <h3>Scaling</h3>
+  <div class="g2">
+    <div class="fm">Min-Max = (X − X_min) / (X_max − X_min)</div>
+    <div class="fm">Z-Scaling = (X − μ) / σ</div>
+  </div>
+
+  <h3>🧠 Key Memory Rules</h3>
+  <div class="g3">
+    <div class="card cd"><strong>FP = Type I = "Cried Wolf"</strong><br><small>Predicted YES, actual NO</small></div>
+    <div class="card cw"><strong>FN = Type II = "Missed It"</strong><br><small>Predicted NO, actual YES</small></div>
+    <div class="card ca"><strong>Precision = What you Predict</strong><br><small>TP / (TP + FP) — denominator has F<strong>P</strong></small></div>
+    <div class="card ci"><strong>Recall = What Really happened</strong><br><small>TP / (TP + FN) — denominator has F<strong>N</strong></small></div>
+    <div class="card"><strong>Lift &gt;1 = Good Association</strong><br><small>Products are bought together more than by chance</small></div>
+    <div class="card cp"><strong>Eigenvalue &gt;1 = Keep Factor</strong><br><small>In PCA/Factor Analysis</small></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════ LAST MINUTE ═══════════════════════════ -->
+<section class="sec" id="lastmin">
+  <div class="sh"><span class="sn">§LM</span><h2>Last Minute Revision</h2></div>
+
+  <div class="card cd">
+    <h4 style="color:var(--high);margin-bottom:10px;">🔥 IF YOU STUDY ONLY 20% — STUDY THIS</h4>
+    <ol>
+      <li>All 5 classification metric formulas (Accuracy, Precision, Recall, F1, Specificity)</li>
+      <li>Confusion matrix: FP = Type I, FN = Type II</li>
+      <li>Apriori: Support = Freq(A∩B)/N, Confidence = Freq(A∩B)/Freq(A)</li>
+      <li>K-Means 5 steps + Euclidean distance formula</li>
+      <li>EDA definition + 3 types (Univariate, Bivariate, Multivariate)</li>
+      <li>Missing value 3 methods: Mean / Median / Mode</li>
+      <li>Supervised vs Unsupervised comparison table</li>
+    </ol>
+  </div>
+
+  <h3>⚡ 1-Hour Revision Checklist</h3>
+  <div class="card">
+    <ul style="list-style:none;padding:0;">
+      <li style="padding:6px 0;border-bottom:1px solid var(--border)">☐ Write all metric formulas from memory (10 min)</li>
+      <li style="padding:6px 0;border-bottom:1px solid var(--border)">☐ Solve 1 confusion matrix from scratch (10 min)</li>
+      <li style="padding:6px 0;border-bottom:1px solid var(--border)">☐ Write Apriori steps + redo the I1–I6 example (15 min)</li>
+      <li style="padding:6px 0;border-bottom:1px solid var(--border)">☐ Write K-Means 5 steps from memory (5 min)</li>
+      <li style="padding:6px 0;border-bottom:1px solid var(--border)">☐ Read Q1 (ML definition) and Q2 (types) theory answers (10 min)</li>
+      <li style="padding:6px 0;border-bottom:1px solid var(--border)">☐ Read Q4 (missing values) and Q8 (metrics) theory answers (10 min)</li>
+    </ul>
+  </div>
+
+  <h3>📋 Theory Answer Writing Rules</h3>
+  <div class="g2">
+    <div class="card ca">
+      <strong>✅ Always Include:</strong>
+      <ul style="margin-top:8px;font-size:13px;">
+        <li>Introduction (2–3 lines connecting to real world)</li>
+        <li>Clear definition with keywords</li>
+        <li>Numbered points with subheadings</li>
+        <li>At least one comparison table</li>
+        <li>A business example or application</li>
+        <li>Conclusion that ties back to business</li>
+      </ul>
+    </div>
+    <div class="card cd">
+      <strong>❌ Never Do:</strong>
+      <ul style="margin-top:8px;font-size:13px;">
+        <li>Start writing without a structure</li>
+        <li>Forget formulas in evaluation/stats answers</li>
+        <li>Write theory without an example</li>
+        <li>Use bullet points without explanations</li>
+        <li>End abruptly — always write a conclusion</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>Pass vs Topper Strategy</h3>
+  <div class="g2">
+    <div class="card cd">
+      <h4 style="color:var(--high)">🎯 Pass (50–60%)</h4>
+      <ol style="margin-top:10px;font-size:13px;">
+        <li>Answer Q8 (metrics) fully → ~10M</li>
+        <li>Answer Q3 (EDA) → ~8M</li>
+        <li>Answer Q2 (ML types table) → ~8M</li>
+        <li>Attempt confusion matrix numerical → ~10M</li>
+        <li>Attempt Apriori partially → ~5M partial</li>
+        <li>Total: ~40M</li>
+      </ol>
+    </div>
+    <div class="card cg">
+      <h4 style="color:#4ade80">🏆 Topper (80–90%)</h4>
+      <ol style="margin-top:10px;font-size:13px;">
+        <li>All 10 theory Q&As fully structured with tables + examples</li>
+        <li>Perfect all 3 numericals (metrics + regression + Apriori)</li>
+        <li>Add diagrams/sketches in preprocessing and EDA answers</li>
+        <li>Use business examples in EVERY answer</li>
+        <li>Write formulas wherever applicable, even in theory</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<div style="padding:28px 50px;background:var(--bg2);border-top:1px solid var(--border);text-align:center;">
+  <p style="color:var(--muted);font-family:'Space Mono',monospace;font-size:11px">FML-1 COMPLETE CRASH COURSE v2 | 60M Theory + 40M Numericals | Ayyo, you've got this 🚀</p>
+  <p style="color:var(--accent);font-family:'Syne',sans-serif;font-size:15px;margin-top:8px;font-weight:700">Trust the prep. Not the panic.</p>
+</div>
+</main>
+
+<button class="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+// Countdown
+function updateCdwn(){
+  const el=document.getElementById('cdwn');
+  if(!el)return;
+  let start;
+  try{start=parseInt(localStorage.getItem('fml1_v2_start'))||0}catch(e){start=0}
+  if(!start){start=Date.now();try{localStorage.setItem('fml1_v2_start',start)}catch(e){}}
+  const elapsed=Math.floor((Date.now()-start)/1000);
+  const total=24*3600;
+  const rem=Math.max(0,total-elapsed);
+  const h=Math.floor(rem/3600),m=Math.floor((rem%3600)/60),s=rem%60;
+  el.textContent=`${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+  if(rem<3600)el.style.color='#ff5e5e';
+  else if(rem<7200)el.style.color='#ffc947';
+}
+setInterval(updateCdwn,1000);updateCdwn();
+
+function toggleAns(btn){
+  const a=btn.nextElementSibling;
+  if(!a)return;
+  a.classList.toggle('show');
+  btn.textContent=a.classList.contains('show')?'▼ Hide Answer':'▶ Show Model Answer';
+}
+function toggleCollapse(h){
+  const i=h.querySelector('.ci2'),b=h.nextElementSibling;
+  if(b&&b.classList.contains('cb')){b.classList.toggle('open');i.classList.toggle('open')}
+}
+
+// Active nav
+const secs=document.querySelectorAll('section[id],div[id]');
+const nis=document.querySelectorAll('.ni');
+new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      nis.forEach(n=>{
+        n.classList.remove('active');
+        if(n.getAttribute('href')==='#'+e.target.id)n.classList.add('active');
+      });
+    }
+  });
+},{threshold:0.2,rootMargin:'-80px 0px -60% 0px'}).observe(document.querySelector('.hero')||document.body);
+secs.forEach(s=>new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      nis.forEach(n=>{
+        n.classList.remove('active');
+        if(n.getAttribute('href')==='#'+e.target.id)n.classList.add('active');
+      });
+    }
+  });
+},{threshold:0.15,rootMargin:'-100px 0px -55% 0px'}).observe(s));
+</script>
+</body>
+</html>
